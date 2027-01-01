@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T01:45:52.682548+00:00",
+  "generated_at": "2027-01-01T10:31:19.526192+00:00",
   "total_items": 200,
   "sources": {
     "hackernews": 60,
-    "youtube": 39,
-    "github": 44,
-    "news": 57
+    "youtube": 40,
+    "github": 45,
+    "news": 55
   },
   "traction_stats": {
-    "max_score": 84.3,
-    "p90_score": 72.62,
-    "p75_score": 65.81
+    "max_score": 78.73,
+    "p90_score": 72.15,
+    "p75_score": 63.8
   },
   "items": [
     {
@@ -22,11 +22,28 @@
       "url": "https://spacexsi.com/news/grok-5",
       "author": "jdoliner",
       "date": "2026-12-31T20:43:39+00:00",
-      "traction_score": 84.3,
+      "traction_score": 78.73,
       "meta": {
         "hn_id": 51138528,
-        "points": 686,
-        "num_comments": 487,
+        "points": 1002,
+        "num_comments": 694,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "207231a40d7a",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "author": "matt3210",
+      "date": "2026-12-31T22:33:02+00:00",
+      "traction_score": 77.42,
+      "meta": {
+        "hn_id": 51139671,
+        "points": 620,
+        "num_comments": 453,
         "story_type": "story"
       }
     },
@@ -39,11 +56,28 @@
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "author": "ff00rr",
       "date": "2026-12-31T15:01:25+00:00",
-      "traction_score": 81.94,
+      "traction_score": 77.08,
       "meta": {
         "hn_id": 51133672,
-        "points": 1309,
-        "num_comments": 466,
+        "points": 1408,
+        "num_comments": 487,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "40c6291ebe16",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "summary": "",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "author": "aiunpacks",
+      "date": "2027-01-01T07:21:10+00:00",
+      "traction_score": 76.49,
+      "meta": {
+        "hn_id": 51143884,
+        "points": 309,
+        "num_comments": 70,
         "story_type": "story"
       }
     },
@@ -52,118 +86,16 @@
       "source": "hackernews",
       "type": "story",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl...",
+      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider :",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "author": "saaaaaam",
       "date": "2026-12-31T16:22:24+00:00",
-      "traction_score": 79.98,
+      "traction_score": 75.73,
       "meta": {
         "hn_id": 51134890,
-        "points": 652,
-        "num_comments": 533,
+        "points": 901,
+        "num_comments": 608,
         "story_type": "story"
-      }
-    },
-    {
-      "id": "207231a40d7a",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "author": "matt3210",
-      "date": "2026-12-31T22:33:02+00:00",
-      "traction_score": 78.08,
-      "meta": {
-        "hn_id": 51139671,
-        "points": 248,
-        "num_comments": 162,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "e5881b6224b8",
-      "source": "hackernews",
-      "type": "story",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "",
-      "url": "https://river.ai/river-1-base",
-      "author": "jasondavies",
-      "date": "2026-12-31T18:35:42+00:00",
-      "traction_score": 77.23,
-      "meta": {
-        "hn_id": 51136885,
-        "points": 568,
-        "num_comments": 139,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "3b104c6521d1",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "summary": "",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "author": "babelfish",
-      "date": "2026-12-31T21:12:35+00:00",
-      "traction_score": 77.22,
-      "meta": {
-        "hn_id": 51138850,
-        "points": 336,
-        "num_comments": 129,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "2b5610e1d2cc",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "summary": "",
-      "url": "https://awfulaitools.com/blog",
-      "author": "ajbt200128",
-      "date": "2026-12-31T17:22:05+00:00",
-      "traction_score": 76.25,
-      "meta": {
-        "hn_id": 51135759,
-        "points": 435,
-        "num_comments": 216,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "194bce240f33",
-      "source": "hackernews",
-      "type": "story",
-      "title": "What Do People Do All Day?",
-      "summary": "",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "author": "todsacerdoti",
-      "date": "2026-12-31T23:45:18+00:00",
-      "traction_score": 75.4,
-      "meta": {
-        "hn_id": 51140369,
-        "points": 147,
-        "num_comments": 94,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "4dae6e217cc3",
-      "source": "youtube",
-      "type": "video",
-      "title": "The battle to replace your smartphone has begun",
-      "summary": "Why are the major technology companies investing in devices that could eventually replace our smartphones? From glasses to ...",
-      "url": "https://www.youtube.com/watch?v=kGrwcbjHY60",
-      "author": "BBC Global",
-      "date": "2027-01-01T01:45:42.721836+00:00",
-      "traction_score": 74.75,
-      "meta": {
-        "video_id": "kGrwcbjHY60",
-        "thumbnail": "https://i.ytimg.com/vi/kGrwcbjHY60/mqdefault.jpg",
-        "duration": "8:28",
-        "view_count": 1299019
       }
     },
     {
@@ -174,13 +106,13 @@
       "summary": "Learn Machine Learning Like a GENIUS and Not Waste Time ######################################### I just started ...",
       "url": "https://www.youtube.com/watch?v=qNxrPri1V0I",
       "author": "Infinite Codes",
-      "date": "2027-01-01T01:45:44.861431+00:00",
+      "date": "2027-01-01T10:31:12.303668+00:00",
       "traction_score": 74.75,
       "meta": {
         "video_id": "qNxrPri1V0I",
         "thumbnail": "https://i.ytimg.com/vi/qNxrPri1V0I/mqdefault.jpg",
         "duration": "15:03",
-        "view_count": 1477039
+        "view_count": 1477221
       }
     },
     {
@@ -191,13 +123,13 @@
       "summary": "Go from zero to a machine learning engineer in 12 months. This step-by-step roadmap covers the essential skills you must learn ...",
       "url": "https://www.youtube.com/watch?v=7IgVGSaQPaw",
       "author": "Programming with Mosh",
-      "date": "2027-01-01T01:45:44.861464+00:00",
+      "date": "2027-01-01T10:31:12.303675+00:00",
       "traction_score": 74.75,
       "meta": {
         "video_id": "7IgVGSaQPaw",
         "thumbnail": "https://i.ytimg.com/vi/7IgVGSaQPaw/mqdefault.jpg",
         "duration": "5:25",
-        "view_count": 1241718
+        "view_count": 1241925
       }
     },
     {
@@ -208,13 +140,13 @@
       "summary": "All Machine Learning algorithms intuitively explained in 17 min ######################################### I just started ...",
       "url": "https://www.youtube.com/watch?v=E0Hmnixke2g",
       "author": "Infinite Codes",
-      "date": "2027-01-01T01:45:44.861486+00:00",
+      "date": "2027-01-01T10:31:12.303682+00:00",
       "traction_score": 74.75,
       "meta": {
         "video_id": "E0Hmnixke2g",
         "thumbnail": "https://i.ytimg.com/vi/E0Hmnixke2g/mqdefault.jpg",
         "duration": "16:30",
-        "view_count": 2498268
+        "view_count": 2498468
       }
     },
     {
@@ -225,13 +157,13 @@
       "summary": "Learn Machine Learning in a way that is accessible to absolute beginners. You will learn the basics of Machine Learning and how ...",
       "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
       "author": "freeCodeCamp.org and Kylie Ying",
-      "date": "2027-01-01T01:45:44.861496+00:00",
+      "date": "2027-01-01T10:31:12.303700+00:00",
       "traction_score": 74.75,
       "meta": {
         "video_id": "i_LwzRVP7bg",
         "thumbnail": "https://i.ytimg.com/vi/i_LwzRVP7bg/mqdefault.jpg",
         "duration": "3:53:53",
-        "view_count": 11179616
+        "view_count": 11180575
       }
     },
     {
@@ -242,30 +174,13 @@
       "summary": "1600 Miles with this... I spent three weeks trying to bridge Reticulum onto HF so two people could pass a real message hundreds ...",
       "url": "https://www.youtube.com/watch?v=5vbl5FL-nsI",
       "author": "Data Slayer",
-      "date": "2027-01-01T01:45:46.732706+00:00",
+      "date": "2027-01-01T10:31:14.122552+00:00",
       "traction_score": 74.75,
       "meta": {
         "video_id": "5vbl5FL-nsI",
         "thumbnail": "https://i.ytimg.com/vi/5vbl5FL-nsI/mqdefault.jpg",
         "duration": "59:02",
-        "view_count": 3060218
-      }
-    },
-    {
-      "id": "a1aa31b71829",
-      "source": "youtube",
-      "type": "video",
-      "title": "Vibe Coding Fundamentals In 33 minutes",
-      "summary": "Head to http://brilliant.org/TinaHuang/ to get started for free with Brilliant's interactive lessons with 20% off an annual membership.",
-      "url": "https://www.youtube.com/watch?v=iLCDSY2XX7E",
-      "author": "Tina Huang",
-      "date": "2027-01-01T01:45:48.678882+00:00",
-      "traction_score": 74.75,
-      "meta": {
-        "video_id": "iLCDSY2XX7E",
-        "thumbnail": "https://i.ytimg.com/vi/iLCDSY2XX7E/mqdefault.jpg",
-        "duration": "33:23",
-        "view_count": 1188392
+        "view_count": 3064942
       }
     },
     {
@@ -276,115 +191,132 @@
       "summary": "Every Programming Language Explained in 16 Minutes! Ever wondered what all these programming languages actually do?",
       "url": "https://www.youtube.com/watch?v=uerEG_yigco",
       "author": "Just Explained",
-      "date": "2027-01-01T01:45:48.678931+00:00",
+      "date": "2027-01-01T10:31:15.921313+00:00",
       "traction_score": 74.75,
       "meta": {
         "video_id": "uerEG_yigco",
         "thumbnail": "https://i.ytimg.com/vi/uerEG_yigco/mqdefault.jpg",
         "duration": "16:33",
-        "view_count": 1433093
+        "view_count": 1434214
       }
     },
     {
-      "id": "d0080a7870b7",
+      "id": "a1aa31b71829",
       "source": "youtube",
       "type": "video",
-      "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
-      "summary": "Learn more about Agentic Coding here → https://ibm.biz/~6fQmfF0jA Not every AI coding task needs the same workflow.",
-      "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
-      "author": "IBM Technology and IBM Developer",
-      "date": "2027-01-01T01:45:48.678941+00:00",
+      "title": "Vibe Coding Fundamentals In 33 minutes",
+      "summary": "Head to http://brilliant.org/TinaHuang/ to get started for free with Brilliant's interactive lessons with 20% off an annual membership.",
+      "url": "https://www.youtube.com/watch?v=iLCDSY2XX7E",
+      "author": "Tina Huang",
+      "date": "2027-01-01T10:31:15.921372+00:00",
       "traction_score": 74.75,
       "meta": {
-        "video_id": "h4tHDFCPmQE",
-        "thumbnail": "https://i.ytimg.com/vi/h4tHDFCPmQE/mqdefault.jpg",
-        "duration": "8:37",
-        "view_count": 2184731
+        "video_id": "iLCDSY2XX7E",
+        "thumbnail": "https://i.ytimg.com/vi/iLCDSY2XX7E/mqdefault.jpg",
+        "duration": "33:23",
+        "view_count": 1188792
       }
     },
     {
-      "id": "f5a269ecf003",
-      "source": "hackernews",
-      "type": "story",
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "author": "cainxinth",
-      "date": "2026-12-31T14:48:13+00:00",
-      "traction_score": 74.57,
-      "meta": {
-        "hn_id": 51133483,
-        "points": 408,
-        "num_comments": 272,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "7b48dea6cf2a",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Tell HN: Happy New Year",
-      "summary": "from sympy import nextprime print(nextprime(2017))",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "author": "pranshuchittora",
-      "date": "2026-12-31T10:11:24+00:00",
-      "traction_score": 73.86,
-      "meta": {
-        "hn_id": 51130763,
-        "points": 722,
-        "num_comments": 249,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "3a6de6ad326e",
+      "id": "740b94761d54",
       "source": "youtube",
       "type": "video",
-      "title": "Altman adds prepper amenities to house; AI expert warns of ‘bleak future’",
-      "summary": "A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the ...",
-      "url": "https://www.youtube.com/watch?v=N52YUbTi6JY",
-      "author": "CNN",
-      "date": "2027-01-01T01:45:40.758589+00:00",
-      "traction_score": 72.62,
+      "title": "AI reports from 2026 | 60 Minutes Full Episodes",
+      "summary": "From January, Bill Whitaker's look at the progress made on AI-powered humanoid robots. From February, Sharyn Alfonsi's report ...",
+      "url": "https://www.youtube.com/watch?v=QHnCyfTEmV4",
+      "author": "60 Minutes",
+      "date": "2027-01-01T10:31:08.647089+00:00",
+      "traction_score": 74.59,
       "meta": {
-        "video_id": "N52YUbTi6JY",
-        "thumbnail": "https://i.ytimg.com/vi/N52YUbTi6JY/mqdefault.jpg",
-        "duration": "11:15",
-        "view_count": 479657
+        "video_id": "QHnCyfTEmV4",
+        "thumbnail": "https://i.ytimg.com/vi/QHnCyfTEmV4/mqdefault.jpg",
+        "duration": "1:46:48",
+        "view_count": 945332
       }
     },
     {
-      "id": "b2294d197f59",
+      "id": "a0859856292b",
+      "source": "youtube",
+      "type": "video",
+      "title": "A brief history of programming...",
+      "summary": "Try out the Junie coding agent in your JetBrains IDE - https://jb.gg/Fireship-Junie-AI Computing has come a long way since we ...",
+      "url": "https://www.youtube.com/watch?v=9uW6B9LPntY",
+      "author": "Fireship",
+      "date": "2027-01-01T10:31:15.921385+00:00",
+      "traction_score": 74.37,
+      "meta": {
+        "video_id": "9uW6B9LPntY",
+        "thumbnail": "https://i.ytimg.com/vi/9uW6B9LPntY/mqdefault.jpg",
+        "duration": "6:09",
+        "view_count": 878274
+      }
+    },
+    {
+      "id": "e5881b6224b8",
       "source": "hackernews",
       "type": "story",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "summary": "",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "author": "EA-3167",
-      "date": "2026-12-31T22:05:10+00:00",
-      "traction_score": 72.49,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "https://x.com/river_ai_inc/status/2138699338805301254",
+      "url": "https://river.ai/river-1-base",
+      "author": "jasondavies",
+      "date": "2026-12-31T18:35:42+00:00",
+      "traction_score": 74.11,
       "meta": {
-        "hn_id": 51139415,
-        "points": 125,
-        "num_comments": 91,
+        "hn_id": 51136885,
+        "points": 868,
+        "num_comments": 219,
         "story_type": "story"
       }
     },
     {
-      "id": "5c1a276b6b4d",
+      "id": "8ced1b2b55f5",
+      "source": "youtube",
+      "type": "video",
+      "title": "I'm begging you to try systems programming",
+      "summary": "Thank you to Paper for sponsoring! Check them out at http://bigboxswe.dev/paper Music as usual gatekept References Eero Alvar ...",
+      "url": "https://www.youtube.com/watch?v=bMhB47Nb2MA",
+      "author": "bigboxSWE",
+      "date": "2027-01-01T10:31:15.921404+00:00",
+      "traction_score": 74.05,
+      "meta": {
+        "video_id": "bMhB47Nb2MA",
+        "thumbnail": "https://i.ytimg.com/vi/bMhB47Nb2MA/mqdefault.jpg",
+        "duration": "6:38",
+        "view_count": 786454
+      }
+    },
+    {
+      "id": "194bce240f33",
       "source": "hackernews",
       "type": "story",
-      "title": "Ladybird is now available for Windows",
+      "title": "What do people do all day?",
       "summary": "",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "author": "frabjoused",
-      "date": "2026-12-30T16:50:14+00:00",
-      "traction_score": 72.28,
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "author": "todsacerdoti",
+      "date": "2026-12-31T23:45:18+00:00",
+      "traction_score": 73.9,
       "meta": {
-        "hn_id": 51120999,
-        "points": 1264,
-        "num_comments": 591,
+        "hn_id": 51140369,
+        "points": 329,
+        "num_comments": 288,
         "story_type": "story"
+      }
+    },
+    {
+      "id": "b714d06007b2",
+      "source": "youtube",
+      "type": "video",
+      "title": "AI Trends 2026: Quantum, Agentic AI & Smarter Automation",
+      "summary": "Ready to become a certified watsonx AI Assistant Engineer v1 - Professional? Register now and use code IBMTechYT20 for 20% ...",
+      "url": "https://www.youtube.com/watch?v=zt0JA5rxdfM",
+      "author": "IBM Technology",
+      "date": "2027-01-01T10:31:08.647101+00:00",
+      "traction_score": 72.36,
+      "meta": {
+        "video_id": "zt0JA5rxdfM",
+        "thumbnail": "https://i.ytimg.com/vi/zt0JA5rxdfM/mqdefault.jpg",
+        "duration": "11:39",
+        "view_count": 437757
       }
     },
     {
@@ -395,46 +327,29 @@
       "summary": "Some people are calling 2026 the last normal year. This video follows five curves that measure A.I., all changing exponentially at ...",
       "url": "https://www.youtube.com/watch?v=T17Z9XnT7JY",
       "author": "Worth Knowing",
-      "date": "2027-01-01T01:45:40.758616+00:00",
+      "date": "2027-01-01T10:31:08.647061+00:00",
       "traction_score": 72.18,
       "meta": {
         "video_id": "T17Z9XnT7JY",
         "thumbnail": "https://i.ytimg.com/vi/T17Z9XnT7JY/mqdefault.jpg",
         "duration": "23:21",
-        "view_count": 411772
-      }
-    },
-    {
-      "id": "2b800726d038",
-      "source": "youtube",
-      "type": "video",
-      "title": "Top 5 Programming Languages to Learn in 2026 (to Actually Get Hired)",
-      "summary": "These are the top programming languages to learn in 2026 if you want to actually land a developer job. Based on real market data ...",
-      "url": "https://www.youtube.com/watch?v=naNcmnKskUE",
-      "author": "Programming with Mosh",
-      "date": "2027-01-01T01:45:48.678920+00:00",
-      "traction_score": 72.04,
-      "meta": {
-        "video_id": "naNcmnKskUE",
-        "thumbnail": "https://i.ytimg.com/vi/naNcmnKskUE/mqdefault.jpg",
-        "duration": "11:31",
-        "view_count": 392179
+        "view_count": 412013
       }
     },
     {
       "id": "3f5bd03376a7",
       "source": "hackernews",
       "type": "story",
-      "title": "Ask HN: Good Alternatives to Claude?",
+      "title": "Ask HN: Good alternatives to Claude?",
       "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
       "url": "https://news.ycombinator.com/item?id=51139409",
       "author": "Michelangelo11",
       "date": "2026-12-31T22:05:00+00:00",
-      "traction_score": 71.99,
+      "traction_score": 72.15,
       "meta": {
         "hn_id": 51139409,
-        "points": 127,
-        "num_comments": 76,
+        "points": 364,
+        "num_comments": 212,
         "story_type": "story"
       }
     },
@@ -446,13 +361,13 @@
       "summary": "Learn how to use AI tools to become more productive as a developer. You will master AI pair programming and agentic terminal ...",
       "url": "https://www.youtube.com/watch?v=wlpBCazAY9Q",
       "author": "freeCodeCamp.org and Beau Carnes",
-      "date": "2027-01-01T01:45:48.678909+00:00",
+      "date": "2027-01-01T10:31:15.921391+00:00",
       "traction_score": 71.86,
       "meta": {
         "video_id": "wlpBCazAY9Q",
         "thumbnail": "https://i.ytimg.com/vi/wlpBCazAY9Q/mqdefault.jpg",
         "duration": "1:25:26",
-        "view_count": 368668
+        "view_count": 368883
       }
     },
     {
@@ -463,47 +378,30 @@
       "summary": "... FLOATPLANE: https://lmg.gg/lttfloatplane ▻ GET A VPN: https://www.piavpn.com/TechLinked ▻ LISTEN TO THE TECH NEWS: ...",
       "url": "https://www.youtube.com/watch?v=TQv-VaBpuqk",
       "author": "TechLinked",
-      "date": "2027-01-01T01:45:42.721859+00:00",
-      "traction_score": 71.58,
+      "date": "2027-01-01T10:31:10.420170+00:00",
+      "traction_score": 71.59,
       "meta": {
         "video_id": "TQv-VaBpuqk",
         "thumbnail": "https://i.ytimg.com/vi/TQv-VaBpuqk/mqdefault.jpg",
         "duration": "29:45",
-        "view_count": 334766
+        "view_count": 335769
       }
     },
     {
-      "id": "bd29b67e3d98",
+      "id": "57fca5f9d4e3",
       "source": "youtube",
       "type": "video",
-      "title": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?",
-      "summary": "Learn more about AI Security here → https://ibm.biz/~JiS4zSkkW What cybersecurity trends could shape 2027? Jeff Crume ...",
-      "url": "https://www.youtube.com/watch?v=Yw-A3DE1V0w",
-      "author": "IBM Technology",
-      "date": "2027-01-01T01:45:40.758627+00:00",
-      "traction_score": 71.45,
+      "title": "2027 Is Going To Be Absolutely Insane",
+      "summary": "2026 Was The Last Normal Year - YouTube description.txt 100% Subscribe To My Newsletter - https://theaigrid.com Listen ...",
+      "url": "https://www.youtube.com/watch?v=3RJKd9RCxaE",
+      "author": "TheAIGRID",
+      "date": "2027-01-01T10:31:08.647076+00:00",
+      "traction_score": 71.29,
       "meta": {
-        "video_id": "Yw-A3DE1V0w",
-        "thumbnail": "https://i.ytimg.com/vi/Yw-A3DE1V0w/mqdefault.jpg",
-        "duration": "20:29",
-        "view_count": 320108
-      }
-    },
-    {
-      "id": "6b5235d5d749",
-      "source": "hackernews",
-      "type": "story",
-      "title": "No One Knows What's Coming",
-      "summary": "",
-      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-      "author": "ingve",
-      "date": "2026-12-31T21:00:27+00:00",
-      "traction_score": 71.44,
-      "meta": {
-        "hn_id": 51138678,
-        "points": 126,
-        "num_comments": 95,
-        "story_type": "story"
+        "video_id": "3RJKd9RCxaE",
+        "thumbnail": "https://i.ytimg.com/vi/3RJKd9RCxaE/mqdefault.jpg",
+        "duration": "30:21",
+        "view_count": 302437
       }
     },
     {
@@ -514,13 +412,13 @@
       "summary": "Take a look at TuxCare's CVE tracker to identify where you're vulnerable, and how you can fix that!",
       "url": "https://www.youtube.com/watch?v=4NdlRlie-A8",
       "author": "The Linux Experiment",
-      "date": "2027-01-01T01:45:46.732632+00:00",
+      "date": "2027-01-01T10:31:14.122501+00:00",
       "traction_score": 70.84,
       "meta": {
         "video_id": "4NdlRlie-A8",
         "thumbnail": "https://i.ytimg.com/vi/4NdlRlie-A8/mqdefault.jpg",
         "duration": "22:22",
-        "view_count": 259476
+        "view_count": 259536
       }
     },
     {
@@ -531,13 +429,47 @@
       "summary": "Learn Machine Learning with a structured and hands-on approach: Machine Learning Scientist Track (Train and develop models) ...",
       "url": "https://www.youtube.com/watch?v=_hdUddANh_o",
       "author": "Tech With Tim",
-      "date": "2027-01-01T01:45:44.861365+00:00",
+      "date": "2027-01-01T10:31:12.303603+00:00",
       "traction_score": 70.57,
       "meta": {
         "video_id": "_hdUddANh_o",
         "thumbnail": "https://i.ytimg.com/vi/_hdUddANh_o/mqdefault.jpg",
         "duration": "15:20",
-        "view_count": 235864
+        "view_count": 235985
+      }
+    },
+    {
+      "id": "d100d770f2da",
+      "source": "youtube",
+      "type": "video",
+      "title": "Spec-Driven Development in 7 Minutes | Stop Vibe Coding in 2027",
+      "summary": "Try CodeRabbit free for 14 days, no credit card required (sponsor): https://coderabbit.link/tech-with-diego-001 What is ...",
+      "url": "https://www.youtube.com/watch?v=kBC55OvJ6Fo",
+      "author": "Tech With Diego",
+      "date": "2027-01-01T10:31:15.921398+00:00",
+      "traction_score": 70.56,
+      "meta": {
+        "video_id": "kBC55OvJ6Fo",
+        "thumbnail": "https://i.ytimg.com/vi/kBC55OvJ6Fo/mqdefault.jpg",
+        "duration": "7:05",
+        "view_count": 235170
+      }
+    },
+    {
+      "id": "b757eddf1659",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "summary": "",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "author": "Jimmc414",
+      "date": "2027-01-01T05:54:22+00:00",
+      "traction_score": 70.52,
+      "meta": {
+        "hn_id": 51143406,
+        "points": 174,
+        "num_comments": 42,
+        "story_type": "story"
       }
     },
     {
@@ -548,30 +480,234 @@
       "summary": "And the winners are… 10. Linux Phone https://www.youtube.com/watch?v=CeuvLg6_f-E 9. Meta VR Glasses ...",
       "url": "https://www.youtube.com/watch?v=6hjboWJ-bFk",
       "author": "SAMTIME",
-      "date": "2027-01-01T01:45:42.721821+00:00",
-      "traction_score": 70.33,
+      "date": "2027-01-01T10:31:10.420153+00:00",
+      "traction_score": 70.35,
       "meta": {
         "video_id": "6hjboWJ-bFk",
         "thumbnail": "https://i.ytimg.com/vi/6hjboWJ-bFk/mqdefault.jpg",
         "duration": "5:28",
-        "view_count": 217030
+        "view_count": 218699
       }
     },
     {
-      "id": "17671b1a33dd",
+      "id": "2f393d76e310",
+      "source": "hackernews",
+      "type": "story",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "summary": "",
+      "url": "https://thelastshelf.org/",
+      "author": "rzk",
+      "date": "2026-12-31T19:19:02+00:00",
+      "traction_score": 69.84,
+      "meta": {
+        "hn_id": 51137492,
+        "points": 534,
+        "num_comments": 103,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "bf0f3316e598",
       "source": "youtube",
       "type": "video",
-      "title": "AI Exploded Again: AI Singularity, Anthropic Quantum, OpenAI Breaks Math, Google Argon...",
-      "summary": "October was an absolutely insane month for AI. OpenAI shocked mathematicians with 722 AI-generated math papers, Anthropic's ...",
-      "url": "https://www.youtube.com/watch?v=Ht5gjvIAEsc",
-      "author": "AI Revolution",
-      "date": "2027-01-01T01:45:40.758667+00:00",
-      "traction_score": 70.21,
+      "title": "AI News: 24 Things You Need To Know This Week",
+      "summary": "Sign into Hyperagent with your existing ChatGPT plan, or choose a paid plan and get $100 in bonus credits: ...",
+      "url": "https://www.youtube.com/watch?v=TVRCcMlvR10",
+      "author": "Matt Wolfe",
+      "date": "2027-01-01T10:31:10.420188+00:00",
+      "traction_score": 69.8,
       "meta": {
-        "video_id": "Ht5gjvIAEsc",
-        "thumbnail": "https://i.ytimg.com/vi/Ht5gjvIAEsc/mqdefault.jpg",
-        "duration": "2:08:35",
-        "view_count": 208228
+        "video_id": "TVRCcMlvR10",
+        "thumbnail": "https://i.ytimg.com/vi/TVRCcMlvR10/mqdefault.jpg",
+        "duration": "26:58",
+        "view_count": 180678
+      }
+    },
+    {
+      "id": "73a3c308604b",
+      "source": "youtube",
+      "type": "video",
+      "title": "This Open Source Project Just Killed the Proxmox GUI!",
+      "summary": "Proxmox Datacenter Manager might already be obsolete… and an open-source project may have just replaced it. In this video we ...",
+      "url": "https://www.youtube.com/watch?v=qnq0Y9mJgXA",
+      "author": "2GuysTek",
+      "date": "2027-01-01T10:31:14.122522+00:00",
+      "traction_score": 69.28,
+      "meta": {
+        "video_id": "qnq0Y9mJgXA",
+        "thumbnail": "https://i.ytimg.com/vi/qnq0Y9mJgXA/mqdefault.jpg",
+        "duration": "16:08",
+        "view_count": 151015
+      }
+    },
+    {
+      "id": "2d9e55f522e3",
+      "source": "youtube",
+      "type": "video",
+      "title": "The Open Source Software I'm using in 2026!",
+      "summary": "I hope you enjoy this one, it's my favorite video I do each year. It's my list of Open Source software I'm using on a regular basis in ...",
+      "url": "https://www.youtube.com/watch?v=Q1AKUkkq3mw",
+      "author": "Awesome Open Source",
+      "date": "2027-01-01T10:31:14.122417+00:00",
+      "traction_score": 69.1,
+      "meta": {
+        "video_id": "Q1AKUkkq3mw",
+        "thumbnail": "https://i.ytimg.com/vi/Q1AKUkkq3mw/mqdefault.jpg",
+        "duration": "33:29",
+        "view_count": 142298
+      }
+    },
+    {
+      "id": "bee6a0f3c698",
+      "source": "youtube",
+      "type": "video",
+      "title": "AI News: This Was a Really Fun Week (5 Incredible Updates)",
+      "summary": "Try Lovable here: https://link.lovable.dev/FqjfDa0 This video is sponsored by Lovable. This week's AI news recap covers ...",
+      "url": "https://www.youtube.com/watch?v=opVvU6Id03I",
+      "author": "Paul J Lipsky",
+      "date": "2027-01-01T10:31:10.420194+00:00",
+      "traction_score": 68.8,
+      "meta": {
+        "video_id": "opVvU6Id03I",
+        "thumbnail": "https://i.ytimg.com/vi/opVvU6Id03I/mqdefault.jpg",
+        "duration": "36:04",
+        "view_count": 128058
+      }
+    },
+    {
+      "id": "22f5ac36df3d",
+      "source": "youtube",
+      "type": "video",
+      "title": "You NEED to try these 12 open-source AI projects RIGHT NOW",
+      "summary": "Try Merlin AI for only $5/month with discount code MATT5: https://www.getmerlin.in/pricing Loop Library: ...",
+      "url": "https://www.youtube.com/watch?v=2lmBj_XQq0I",
+      "author": "Matthew Berman",
+      "date": "2027-01-01T10:31:14.122513+00:00",
+      "traction_score": 68.69,
+      "meta": {
+        "video_id": "2lmBj_XQq0I",
+        "thumbnail": "https://i.ytimg.com/vi/2lmBj_XQq0I/mqdefault.jpg",
+        "duration": "15:13",
+        "view_count": 123298
+      }
+    },
+    {
+      "id": "b2294d197f59",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "author": "EA-3167",
+      "date": "2026-12-31T22:05:10+00:00",
+      "traction_score": 67.89,
+      "meta": {
+        "hn_id": 51139415,
+        "points": 196,
+        "num_comments": 138,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "881e1c8cb31a",
+      "source": "youtube",
+      "type": "video",
+      "title": "The New Coding Roadmap for Beginners (AI Changed Everything)",
+      "summary": "Join my FREE live AI Agent Launch Masterclass (Dec 1 + 2, 7 PM ET): ...",
+      "url": "https://www.youtube.com/watch?v=JH_5BoTFeps",
+      "author": "Tech With Tim",
+      "date": "2027-01-01T10:31:15.921363+00:00",
+      "traction_score": 67.69,
+      "meta": {
+        "video_id": "JH_5BoTFeps",
+        "thumbnail": "https://i.ytimg.com/vi/JH_5BoTFeps/mqdefault.jpg",
+        "duration": "17:37",
+        "view_count": 87360
+      }
+    },
+    {
+      "id": "7a0afa1d864c",
+      "source": "youtube",
+      "type": "video",
+      "title": "Simple Machine Learning Code Tutorial for Beginners with Sklearn Scikit-Learn",
+      "summary": "Ready to dive into practical Machine Learning using the easiest library in the world?? Allow me to introduce you to this ...",
+      "url": "https://www.youtube.com/watch?v=-IvNzmrcyUM",
+      "author": "Python Simplified",
+      "date": "2027-01-01T10:31:12.303688+00:00",
+      "traction_score": 67.65,
+      "meta": {
+        "video_id": "-IvNzmrcyUM",
+        "thumbnail": "https://i.ytimg.com/vi/-IvNzmrcyUM/mqdefault.jpg",
+        "duration": "23:37",
+        "view_count": 86018
+      }
+    },
+    {
+      "id": "ed8f130864f2",
+      "source": "youtube",
+      "type": "video",
+      "title": "Tutorial on How I Made a Viral Roblox Game With Claude AI (100% Easy)",
+      "summary": "Claude Opus 5.6 built me a viral Roblox game with ForgeGUI, and it's INSANE. I didn't write a single line of code. In this video I ...",
+      "url": "https://www.youtube.com/watch?v=iPyPvRTOxbM",
+      "author": "Yxii",
+      "date": "2027-01-01T10:31:15.921378+00:00",
+      "traction_score": 67.3,
+      "meta": {
+        "video_id": "iPyPvRTOxbM",
+        "thumbnail": "https://i.ytimg.com/vi/iPyPvRTOxbM/mqdefault.jpg",
+        "duration": "10:29",
+        "view_count": 76404
+      }
+    },
+    {
+      "id": "57facdab5f33",
+      "source": "youtube",
+      "type": "video",
+      "title": "How I'd Learn Machine Learning in 2026 (If I Was Starting Over)",
+      "summary": "Check Out Scrimba's New Intro to Python Course: https://scrimba.com/learn-python-c04n8v7vf9?via=MarinaWyss It's currently free ...",
+      "url": "https://www.youtube.com/watch?v=UZ_rK9gzVSc",
+      "author": "Marina Wyss - AI & Machine Learning",
+      "date": "2027-01-01T10:31:12.303655+00:00",
+      "traction_score": 66.67,
+      "meta": {
+        "video_id": "UZ_rK9gzVSc",
+        "thumbnail": "https://i.ytimg.com/vi/UZ_rK9gzVSc/mqdefault.jpg",
+        "duration": "11:09",
+        "view_count": 61335
+      }
+    },
+    {
+      "id": "cce119d98a27",
+      "source": "youtube",
+      "type": "video",
+      "title": "Machine Learning Tutorial for Beginners",
+      "summary": "In this beginner friendly machine learning crash course, we will go over the theory and coding for all the required machine ...",
+      "url": "https://www.youtube.com/watch?v=SkvBO4ROl3Q",
+      "author": "codebasics",
+      "date": "2027-01-01T10:31:12.303694+00:00",
+      "traction_score": 66.57,
+      "meta": {
+        "video_id": "SkvBO4ROl3Q",
+        "thumbnail": "https://i.ytimg.com/vi/SkvBO4ROl3Q/mqdefault.jpg",
+        "duration": "5:24:57",
+        "view_count": 59314
+      }
+    },
+    {
+      "id": "0baa6bb3ad66",
+      "source": "youtube",
+      "type": "video",
+      "title": "Code Is Cheap, Attention Isn't | Julius Marminge (Effect Days 2026)",
+      "summary": "Join the Effect community → https://discord.gg/effect-ts How does a small engineering team merge ~ 7000 pull requests in a single ...",
+      "url": "https://www.youtube.com/watch?v=fJNLcpE52qg",
+      "author": "Effect | TypeScript for the AI Era",
+      "date": "2027-01-01T10:31:14.122558+00:00",
+      "traction_score": 65.28,
+      "meta": {
+        "video_id": "fJNLcpE52qg",
+        "thumbnail": "https://i.ytimg.com/vi/fJNLcpE52qg/mqdefault.jpg",
+        "duration": "24:11",
+        "view_count": 37923
       }
     },
     {
@@ -583,301 +719,29 @@
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "author": "nwcs",
       "date": "2026-12-31T14:04:36+00:00",
-      "traction_score": 69.79,
+      "traction_score": 65.24,
       "meta": {
         "hn_id": 51132881,
-        "points": 250,
-        "num_comments": 148,
+        "points": 270,
+        "num_comments": 155,
         "story_type": "story"
       }
     },
     {
-      "id": "e82f9ced3b0b",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( http",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "author": "george_max",
-      "date": "2026-12-31T23:58:38+00:00",
-      "traction_score": 69.57,
-      "meta": {
-        "hn_id": 51140488,
-        "points": 53,
-        "num_comments": 61,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "73a3c308604b",
+      "id": "44ac3804d3d0",
       "source": "youtube",
       "type": "video",
-      "title": "This Open Source Project Just Killed the Proxmox GUI!",
-      "summary": "Proxmox Datacenter Manager might already be obsolete… and an open-source project may have just replaced it. In this video we ...",
-      "url": "https://www.youtube.com/watch?v=qnq0Y9mJgXA",
-      "author": "2GuysTek",
-      "date": "2027-01-01T01:45:46.732671+00:00",
-      "traction_score": 69.28,
+      "title": "AI SHOCKED The World This Year... 40 Biggest Moments Of 2026",
+      "summary": "We counted down the 40 biggest AI moments of 2026, from a robot that needed a police escort to the AI its own makers keep ...",
+      "url": "https://www.youtube.com/watch?v=PU8ylean7vM",
+      "author": "AI Revolution",
+      "date": "2027-01-01T10:31:08.647068+00:00",
+      "traction_score": 64.79,
       "meta": {
-        "video_id": "qnq0Y9mJgXA",
-        "thumbnail": "https://i.ytimg.com/vi/qnq0Y9mJgXA/mqdefault.jpg",
-        "duration": "16:08",
-        "view_count": 150987
-      }
-    },
-    {
-      "id": "2d9e55f522e3",
-      "source": "youtube",
-      "type": "video",
-      "title": "The Open Source Software I'm using in 2026!",
-      "summary": "I hope you enjoy this one, it's my favorite video I do each year. It's my list of Open Source software I'm using on a regular basis in ...",
-      "url": "https://www.youtube.com/watch?v=Q1AKUkkq3mw",
-      "author": "Awesome Open Source",
-      "date": "2027-01-01T01:45:46.732559+00:00",
-      "traction_score": 69.1,
-      "meta": {
-        "video_id": "Q1AKUkkq3mw",
-        "thumbnail": "https://i.ytimg.com/vi/Q1AKUkkq3mw/mqdefault.jpg",
-        "duration": "33:29",
-        "view_count": 142253
-      }
-    },
-    {
-      "id": "22f5ac36df3d",
-      "source": "youtube",
-      "type": "video",
-      "title": "You NEED to try these 12 open-source AI projects RIGHT NOW",
-      "summary": "Try Merlin AI for only $5/month with discount code MATT5: https://www.getmerlin.in/pricing Loop Library: ...",
-      "url": "https://www.youtube.com/watch?v=2lmBj_XQq0I",
-      "author": "Matthew Berman",
-      "date": "2027-01-01T01:45:46.732646+00:00",
-      "traction_score": 68.69,
-      "meta": {
-        "video_id": "2lmBj_XQq0I",
-        "thumbnail": "https://i.ytimg.com/vi/2lmBj_XQq0I/mqdefault.jpg",
-        "duration": "15:13",
-        "view_count": 123291
-      }
-    },
-    {
-      "id": "34880d874db7",
-      "source": "youtube",
-      "type": "video",
-      "title": "The ONLY Vibe Coding Tutorial Beginners Need in 2026",
-      "summary": "00:00 - Intro: The Only Vibe Coding Tutorial Beginners Need in 2026 01:07 - Project Overview: Building the \"Streak\" Habit Tracker ...",
-      "url": "https://www.youtube.com/watch?v=KokwuPBmP44",
-      "author": "Mikey No Code",
-      "date": "2027-01-01T01:45:48.678953+00:00",
-      "traction_score": 67.72,
-      "meta": {
-        "video_id": "KokwuPBmP44",
-        "thumbnail": "https://i.ytimg.com/vi/KokwuPBmP44/mqdefault.jpg",
-        "duration": "16:17",
-        "view_count": 88172
-      }
-    },
-    {
-      "id": "881e1c8cb31a",
-      "source": "youtube",
-      "type": "video",
-      "title": "The New Coding Roadmap for Beginners (AI Changed Everything)",
-      "summary": "Join my FREE live AI Agent Launch Masterclass (Dec 1 + 2, 7 PM ET): ...",
-      "url": "https://www.youtube.com/watch?v=JH_5BoTFeps",
-      "author": "Tech With Tim",
-      "date": "2027-01-01T01:45:48.678897+00:00",
-      "traction_score": 67.69,
-      "meta": {
-        "video_id": "JH_5BoTFeps",
-        "thumbnail": "https://i.ytimg.com/vi/JH_5BoTFeps/mqdefault.jpg",
-        "duration": "17:37",
-        "view_count": 87205
-      }
-    },
-    {
-      "id": "7a0afa1d864c",
-      "source": "youtube",
-      "type": "video",
-      "title": "Simple Machine Learning Code Tutorial for Beginners with Sklearn Scikit-Learn",
-      "summary": "Ready to dive into practical Machine Learning using the easiest library in the world?? Allow me to introduce you to this ...",
-      "url": "https://www.youtube.com/watch?v=-IvNzmrcyUM",
-      "author": "Python Simplified",
-      "date": "2027-01-01T01:45:44.861507+00:00",
-      "traction_score": 67.65,
-      "meta": {
-        "video_id": "-IvNzmrcyUM",
-        "thumbnail": "https://i.ytimg.com/vi/-IvNzmrcyUM/mqdefault.jpg",
-        "duration": "23:37",
-        "view_count": 85978
-      }
-    },
-    {
-      "id": "635cc036f489",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "summary": "",
-      "url": "https://packages.ubuntu.com/",
-      "author": "crtasm",
-      "date": "2026-12-31T18:04:40+00:00",
-      "traction_score": 67.6,
-      "meta": {
-        "hn_id": 51136376,
-        "points": 138,
-        "num_comments": 63,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "0ab18a42d279",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Open Problems in History",
-      "summary": "The list is at https://historyproblems.com/",
-      "url": "https://historyproblems.com/about",
-      "author": "whythismatters",
-      "date": "2026-12-31T22:28:34+00:00",
-      "traction_score": 67.36,
-      "meta": {
-        "hn_id": 51139625,
-        "points": 78,
-        "num_comments": 31,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "ed8f130864f2",
-      "source": "youtube",
-      "type": "video",
-      "title": "Tutorial on How I Made a Viral Roblox Game With Claude AI (100% Easy)",
-      "summary": "Claude Opus 5.6 built me a viral Roblox game with ForgeGUI, and it's INSANE. I didn't write a single line of code. In this video I ...",
-      "url": "https://www.youtube.com/watch?v=iPyPvRTOxbM",
-      "author": "Yxii",
-      "date": "2027-01-01T01:45:48.678814+00:00",
-      "traction_score": 67.01,
-      "meta": {
-        "video_id": "iPyPvRTOxbM",
-        "thumbnail": "https://i.ytimg.com/vi/iPyPvRTOxbM/mqdefault.jpg",
-        "duration": "10:29",
-        "view_count": 68977
-      }
-    },
-    {
-      "id": "7dc12657e7fe",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Niri 26.12 Released",
-      "summary": "",
-      "url": "https://lwn.net/Articles/1117144/",
-      "author": "ndr",
-      "date": "2026-12-31T14:58:42+00:00",
-      "traction_score": 66.88,
-      "meta": {
-        "hn_id": 51133629,
-        "points": 178,
-        "num_comments": 79,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "57facdab5f33",
-      "source": "youtube",
-      "type": "video",
-      "title": "How I'd Learn Machine Learning in 2026 (If I Was Starting Over)",
-      "summary": "Check Out Scrimba's New Intro to Python Course: https://scrimba.com/learn-python-c04n8v7vf9?via=MarinaWyss It's currently free ...",
-      "url": "https://www.youtube.com/watch?v=UZ_rK9gzVSc",
-      "author": "Marina Wyss - AI & Machine Learning",
-      "date": "2027-01-01T01:45:44.861476+00:00",
-      "traction_score": 66.67,
-      "meta": {
-        "video_id": "UZ_rK9gzVSc",
-        "thumbnail": "https://i.ytimg.com/vi/UZ_rK9gzVSc/mqdefault.jpg",
-        "duration": "11:09",
-        "view_count": 61280
-      }
-    },
-    {
-      "id": "cce119d98a27",
-      "source": "youtube",
-      "type": "video",
-      "title": "Machine Learning Tutorial for Beginners",
-      "summary": "In this beginner friendly machine learning crash course, we will go over the theory and coding for all the required machine ...",
-      "url": "https://www.youtube.com/watch?v=SkvBO4ROl3Q",
-      "author": "codebasics",
-      "date": "2027-01-01T01:45:44.861447+00:00",
-      "traction_score": 66.57,
-      "meta": {
-        "video_id": "SkvBO4ROl3Q",
-        "thumbnail": "https://i.ytimg.com/vi/SkvBO4ROl3Q/mqdefault.jpg",
-        "duration": "5:24:57",
-        "view_count": 59219
-      }
-    },
-    {
-      "id": "4fd7c970cbb2",
-      "source": "hackernews",
-      "type": "story",
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "summary": "",
-      "url": "https://ghuntley.com/quine/",
-      "author": "ghuntley",
-      "date": "2026-12-31T13:55:13+00:00",
-      "traction_score": 66.48,
-      "meta": {
-        "hn_id": 51132740,
-        "points": 163,
-        "num_comments": 102,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "56011dbe24f8",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Performance Prompts",
-      "summary": "",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "author": "mfrw",
-      "date": "2026-12-31T12:15:39+00:00",
-      "traction_score": 66.38,
-      "meta": {
-        "hn_id": 51131787,
-        "points": 310,
-        "num_comments": 55,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "d8a1aacbd8cf",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "summary": "",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "author": "SJMG",
-      "date": "2026-12-31T16:39:45+00:00",
-      "traction_score": 65.81,
-      "meta": {
-        "hn_id": 51135159,
-        "points": 150,
-        "num_comments": 47,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "d491768ed08b",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Home Assistant, beyond the light switch",
-      "summary": "",
-      "url": "https://dr-knz.net/ha/",
-      "author": "knz42",
-      "date": "2026-12-31T14:51:14+00:00",
-      "traction_score": 65.73,
-      "meta": {
-        "hn_id": 51133521,
-        "points": 141,
-        "num_comments": 80,
-        "story_type": "story"
+        "video_id": "PU8ylean7vM",
+        "thumbnail": "https://i.ytimg.com/vi/PU8ylean7vM/mqdefault.jpg",
+        "duration": "1:02:50",
+        "view_count": 32020
       }
     },
     {
@@ -889,10 +753,10 @@
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "author": "DeadInternetStudios",
       "date": "2026-12-30T17:21:59+00:00",
-      "traction_score": 65.35,
+      "traction_score": 64.54,
       "meta": {
-        "stars": 3923,
-        "forks": 229,
+        "stars": 4478,
+        "forks": 242,
         "language": "Python",
         "topics": [
           "2d-graphics",
@@ -905,40 +769,6 @@
       }
     },
     {
-      "id": "44ac3804d3d0",
-      "source": "youtube",
-      "type": "video",
-      "title": "AI SHOCKED The World This Year... 40 Biggest Moments Of 2026",
-      "summary": "We counted down the 40 biggest AI moments of 2026, from a robot that needed a police escort to the AI its own makers keep ...",
-      "url": "https://www.youtube.com/watch?v=PU8ylean7vM",
-      "author": "AI Revolution",
-      "date": "2027-01-01T01:45:40.758501+00:00",
-      "traction_score": 64.69,
-      "meta": {
-        "video_id": "PU8ylean7vM",
-        "thumbnail": "https://i.ytimg.com/vi/PU8ylean7vM/mqdefault.jpg",
-        "duration": "1:02:50",
-        "view_count": 30955
-      }
-    },
-    {
-      "id": "4efda675f761",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "summary": "",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "author": "_ZeD_",
-      "date": "2026-12-31T07:49:12+00:00",
-      "traction_score": 64.44,
-      "meta": {
-        "hn_id": 51129807,
-        "points": 270,
-        "num_comments": 83,
-        "story_type": "story"
-      }
-    },
-    {
       "id": "5294a930966a",
       "source": "github",
       "type": "repo",
@@ -947,10 +777,10 @@
       "url": "https://github.com/zhinea/tinydroid",
       "author": "zhinea",
       "date": "2026-12-28T04:20:34+00:00",
-      "traction_score": 64.08,
+      "traction_score": 64.46,
       "meta": {
-        "stars": 4421,
-        "forks": 482,
+        "stars": 4762,
+        "forks": 502,
         "language": "Rust",
         "topics": [
           "adb",
@@ -963,19 +793,70 @@
       }
     },
     {
-      "id": "6db5016e2359",
+      "id": "f4a02aba6941",
       "source": "hackernews",
       "type": "story",
-      "title": "ARTEX attacks and how to stop them",
-      "summary": "",
-      "url": "https://stopartex.com/ttps",
-      "author": "charlieekelly",
-      "date": "2026-12-31T09:42:04+00:00",
-      "traction_score": 64.02,
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "summary": "https://x.com/Tesla/status/2138675713834365309",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "author": "holler",
+      "date": "2026-12-31T19:00:02+00:00",
+      "traction_score": 64.2,
       "meta": {
-        "hn_id": 51130541,
-        "points": 180,
-        "num_comments": 96,
+        "hn_id": 51137210,
+        "points": 139,
+        "num_comments": 134,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "0ab18a42d279",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Open Problems in History",
+      "summary": "The list is at https://historyproblems.com/",
+      "url": "https://historyproblems.com/about",
+      "author": "whythismatters",
+      "date": "2026-12-31T22:28:34+00:00",
+      "traction_score": 64.2,
+      "meta": {
+        "hn_id": 51139625,
+        "points": 172,
+        "num_comments": 48,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "6921504eeae0",
+      "source": "hackernews",
+      "type": "story",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "summary": "",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "author": "felineflock",
+      "date": "2027-01-01T08:13:18+00:00",
+      "traction_score": 64.13,
+      "meta": {
+        "hn_id": 51144190,
+        "points": 53,
+        "num_comments": 13,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "fc9a31455856",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Keeping SSH keys off my laptop",
+      "summary": "",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "author": "taubek",
+      "date": "2027-01-01T01:13:03+00:00",
+      "traction_score": 63.87,
+      "meta": {
+        "hn_id": 51141224,
+        "points": 123,
+        "num_comments": 36,
         "story_type": "story"
       }
     },
@@ -987,48 +868,30 @@
       "summary": "AI's rapid evolution has left even longtime experts rethinking what's possible, as the conversation shifts from hypothetical ...",
       "url": "https://www.youtube.com/watch?v=sDU-4ilQ4c0",
       "author": "This Week in Tech",
-      "date": "2027-01-01T01:45:42.721879+00:00",
-      "traction_score": 63.79,
+      "date": "2027-01-01T10:31:10.420181+00:00",
+      "traction_score": 63.8,
       "meta": {
         "video_id": "sDU-4ilQ4c0",
         "thumbnail": "https://i.ytimg.com/vi/sDU-4ilQ4c0/mqdefault.jpg",
         "duration": "3:11:28",
-        "view_count": 22727
+        "view_count": 22785
       }
     },
     {
-      "id": "dfafe9f67dd6",
-      "source": "github",
-      "type": "repo",
-      "title": "constantterm/gln — No description",
-      "summary": "",
-      "url": "https://github.com/constantterm/gln",
-      "author": "constantterm",
-      "date": "2026-12-29T06:10:22+00:00",
-      "traction_score": 63.44,
+      "id": "d6415909209e",
+      "source": "youtube",
+      "type": "video",
+      "title": "A New Rise In An Old Kind Of Open Source",
+      "summary": "In the past open source was done a bit differently than it is today in a bit more of a locked down fashion and with the rise of AI we ...",
+      "url": "https://www.youtube.com/watch?v=wlTtyJxvvuc",
+      "author": "Brodie Robertson",
+      "date": "2027-01-01T10:31:14.122545+00:00",
+      "traction_score": 63.71,
       "meta": {
-        "stars": 2991,
-        "forks": 620,
-        "language": "Lean",
-        "topics": [],
-        "full_name": "constantterm/gln"
-      }
-    },
-    {
-      "id": "08b85f88e2e2",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "summary": "",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "author": "frabjoused",
-      "date": "2026-12-31T19:20:25+00:00",
-      "traction_score": 63.34,
-      "meta": {
-        "hn_id": 51137522,
-        "points": 95,
-        "num_comments": 19,
-        "story_type": "story"
+        "video_id": "wlTtyJxvvuc",
+        "thumbnail": "https://i.ytimg.com/vi/wlTtyJxvvuc/mqdefault.jpg",
+        "duration": "16:08",
+        "view_count": 22091
       }
     },
     {
@@ -1040,10 +903,10 @@
       "url": "https://github.com/everettjf/PocketNT",
       "author": "everettjf",
       "date": "2026-12-26T01:02:34+00:00",
-      "traction_score": 62.78,
+      "traction_score": 63.42,
       "meta": {
-        "stars": 4361,
-        "forks": 313,
+        "stars": 4752,
+        "forks": 347,
         "language": "C++",
         "topics": [
           "android",
@@ -1056,70 +919,88 @@
       }
     },
     {
-      "id": "6401748a414c",
+      "id": "dfafe9f67dd6",
+      "source": "github",
+      "type": "repo",
+      "title": "constantterm/gln — No description",
+      "summary": "",
+      "url": "https://github.com/constantterm/gln",
+      "author": "constantterm",
+      "date": "2026-12-29T06:10:22+00:00",
+      "traction_score": 63.4,
+      "meta": {
+        "stars": 3069,
+        "forks": 632,
+        "language": "Lean",
+        "topics": [],
+        "full_name": "constantterm/gln"
+      }
+    },
+    {
+      "id": "407117eca6c0",
       "source": "hackernews",
       "type": "story",
-      "title": "Goodbye EC-256",
+      "title": "Humans will walk on the moon again before HS2 is finished",
       "summary": "",
-      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
       "author": "speckx",
-      "date": "2026-12-31T12:59:39+00:00",
-      "traction_score": 62.47,
+      "date": "2026-12-31T19:26:24+00:00",
+      "traction_score": 63.08,
       "meta": {
-        "hn_id": 51132170,
-        "points": 109,
-        "num_comments": 64,
+        "hn_id": 51137603,
+        "points": 105,
+        "num_comments": 131,
         "story_type": "story"
       }
     },
     {
-      "id": "3efc57b671eb",
-      "source": "youtube",
-      "type": "video",
-      "title": "Tech Weekly: iPhone Duo launches, websites taken down globally",
-      "summary": "From Apple entering the foldable market to websites going offline across the world, here are the week's hottest stories in tech.",
-      "url": "https://www.youtube.com/watch?v=WFDSApkzHuo",
-      "author": "Reuters",
-      "date": "2027-01-01T01:45:42.721848+00:00",
-      "traction_score": 62.44,
-      "meta": {
-        "video_id": "WFDSApkzHuo",
-        "thumbnail": "https://i.ytimg.com/vi/WFDSApkzHuo/mqdefault.jpg",
-        "duration": "2:04",
-        "view_count": 14232
-      }
-    },
-    {
-      "id": "dace8d61153e",
+      "id": "56011dbe24f8",
       "source": "hackernews",
       "type": "story",
-      "title": "The $25B Eigenvector [pdf]",
+      "title": "Performance Prompts",
       "summary": "",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "author": "jxmorris12",
-      "date": "2027-01-01T00:33:49+00:00",
-      "traction_score": 62.33,
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "author": "mfrw",
+      "date": "2026-12-31T12:15:39+00:00",
+      "traction_score": 62.58,
       "meta": {
-        "hn_id": 51140829,
-        "points": 31,
-        "num_comments": 10,
+        "hn_id": 51131787,
+        "points": 344,
+        "num_comments": 60,
         "story_type": "story"
       }
     },
     {
-      "id": "67e76e8b0a3a",
+      "id": "7dc12657e7fe",
       "source": "hackernews",
       "type": "story",
-      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "title": "Niri 26.12 Released",
       "summary": "",
-      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-      "author": "leonidasv",
-      "date": "2026-12-31T22:13:04+00:00",
-      "traction_score": 61.66,
+      "url": "https://lwn.net/Articles/1117144/",
+      "author": "ndr",
+      "date": "2026-12-31T14:58:42+00:00",
+      "traction_score": 61.99,
       "meta": {
-        "hn_id": 51139488,
-        "points": 70,
-        "num_comments": 6,
+        "hn_id": 51133629,
+        "points": 186,
+        "num_comments": 85,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "4fd7c970cbb2",
+      "source": "hackernews",
+      "type": "story",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "summary": "",
+      "url": "https://ghuntley.com/quine/",
+      "author": "ghuntley",
+      "date": "2026-12-31T13:55:13+00:00",
+      "traction_score": 61.96,
+      "meta": {
+        "hn_id": 51132740,
+        "points": 173,
+        "num_comments": 109,
         "story_type": "story"
       }
     },
@@ -1132,13 +1013,98 @@
       "url": "https://github.com/NarYuki/Droidmony",
       "author": "NarYuki",
       "date": "2026-12-28T08:05:24+00:00",
-      "traction_score": 61.63,
+      "traction_score": 61.91,
       "meta": {
-        "stars": 3290,
-        "forks": 306,
+        "stars": 3458,
+        "forks": 320,
         "language": "Kotlin",
         "topics": [],
         "full_name": "NarYuki/Droidmony"
+      }
+    },
+    {
+      "id": "d491768ed08b",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Home Assistant, beyond the light switch",
+      "summary": "",
+      "url": "https://dr-knz.net/ha/",
+      "author": "knz42",
+      "date": "2026-12-31T14:51:14+00:00",
+      "traction_score": 61.86,
+      "meta": {
+        "hn_id": 51133521,
+        "points": 175,
+        "num_comments": 91,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "dace8d61153e",
+      "source": "hackernews",
+      "type": "story",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "summary": "",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "author": "jxmorris12",
+      "date": "2027-01-01T00:33:49+00:00",
+      "traction_score": 61.76,
+      "meta": {
+        "hn_id": 51140829,
+        "points": 95,
+        "num_comments": 32,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "5b9251c824b9",
+      "source": "hackernews",
+      "type": "story",
+      "title": "The Joy of Kintsugi",
+      "summary": "",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "author": "Curiositry",
+      "date": "2027-01-01T04:28:53+00:00",
+      "traction_score": 61.58,
+      "meta": {
+        "hn_id": 51142878,
+        "points": 67,
+        "num_comments": 16,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "4efda675f761",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Chromium is in F-Droid",
+      "summary": "",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "author": "_ZeD_",
+      "date": "2026-12-31T07:49:12+00:00",
+      "traction_score": 61.54,
+      "meta": {
+        "hn_id": 51129807,
+        "points": 299,
+        "num_comments": 87,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "db898317f63c",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Welp, my thesis problem is probably solved now",
+      "summary": "",
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "author": "azhenley",
+      "date": "2027-01-01T09:35:36+00:00",
+      "traction_score": 61.49,
+      "meta": {
+        "hn_id": 51144680,
+        "points": 16,
+        "num_comments": 18,
+        "story_type": "story"
       }
     },
     {
@@ -1149,7 +1115,7 @@
       "summary": "Tell your dad that Kyler says hi.",
       "url": "https://www.youtube.com/watch?v=H4wjpWsISdI",
       "author": "UFD Tech",
-      "date": "2027-01-01T01:45:42.721869+00:00",
+      "date": "2027-01-01T10:31:10.420176+00:00",
       "traction_score": 61.15,
       "meta": {
         "video_id": "H4wjpWsISdI",
@@ -1159,88 +1125,54 @@
       }
     },
     {
-      "id": "020413693152",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "summary": "",
-      "url": "https://github.com/sunmodza/picgrep",
-      "author": "sunmodza",
-      "date": "2026-12-31T07:55:34+00:00",
-      "traction_score": 60.94,
-      "meta": {
-        "hn_id": 51129845,
-        "points": 207,
-        "num_comments": 40,
-        "story_type": "story"
-      }
-    },
-    {
       "id": "b986e3a540c4",
       "source": "youtube",
       "type": "video",
-      "title": "2026 AI in review",
+      "title": "A look back at 2026 AI breakthroughs and predictions for 2027",
       "summary": "In 2026, AI became more advanced and integrated into people's daily lives. Tech journalist Patrick McGee looks back at AI ...",
       "url": "https://www.youtube.com/watch?v=fEcM8DMORI0",
       "author": "CBS News",
-      "date": "2027-01-01T01:45:40.758572+00:00",
-      "traction_score": 60.71,
+      "date": "2027-01-01T10:31:08.647050+00:00",
+      "traction_score": 61.12,
       "meta": {
         "video_id": "fEcM8DMORI0",
         "thumbnail": "https://i.ytimg.com/vi/fEcM8DMORI0/mqdefault.jpg",
         "duration": "5:27",
-        "view_count": 7832
+        "view_count": 9028
       }
     },
     {
-      "id": "21358f6e29f0",
+      "id": "d8a1aacbd8cf",
       "source": "hackernews",
       "type": "story",
-      "title": "Plaud – Cybersecurity Incident",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
       "summary": "",
-      "url": "https://security.plaud.ai/notice",
-      "author": "woodylondon",
-      "date": "2026-12-31T23:32:05+00:00",
-      "traction_score": 60.37,
+      "url": "https://nimony.org/version_6_0_0.html",
+      "author": "SJMG",
+      "date": "2026-12-31T16:39:45+00:00",
+      "traction_score": 61.06,
       "meta": {
-        "hn_id": 51140232,
-        "points": 29,
-        "num_comments": 9,
+        "hn_id": 51135159,
+        "points": 162,
+        "num_comments": 60,
         "story_type": "story"
       }
     },
     {
-      "id": "7918fb4f6a33",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "summary": "",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "author": "Jimmc414",
-      "date": "2026-12-31T20:11:10+00:00",
-      "traction_score": 60.37,
+      "id": "ce06a201410a",
+      "source": "youtube",
+      "type": "video",
+      "title": "How artificial intelligence evolved: The Year 2026",
+      "summary": "George Stephanopoulos explored how A.I. evolved from tech novelty into one of the biggest forces of 2026. ––– Subscribe to ABC ...",
+      "url": "https://www.youtube.com/watch?v=QUca-q2Y8TA",
+      "author": "ABC News",
+      "date": "2027-01-01T10:31:08.646992+00:00",
+      "traction_score": 60.77,
       "meta": {
-        "hn_id": 51138194,
-        "points": 56,
-        "num_comments": 12,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "5ac4faad51f0",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Fil-C Forks",
-      "summary": "",
-      "url": "https://fil-c.org/forks",
-      "author": "pizlonator",
-      "date": "2026-12-31T21:41:33+00:00",
-      "traction_score": 60.1,
-      "meta": {
-        "hn_id": 51139180,
-        "points": 84,
-        "num_comments": 3,
-        "story_type": "story"
+        "video_id": "QUca-q2Y8TA",
+        "thumbnail": "https://i.ytimg.com/vi/QUca-q2Y8TA/mqdefault.jpg",
+        "duration": "5:47",
+        "view_count": 7986
       }
     },
     {
@@ -1251,81 +1183,31 @@
       "summary": "We take a look back at some of the biggest stories covered on This Week in Tech: • Vibe Coding and the Overwhelm • CES 2026: ...",
       "url": "https://www.youtube.com/watch?v=G5C930or8lQ",
       "author": "This Week in Tech",
-      "date": "2027-01-01T01:45:42.721724+00:00",
-      "traction_score": 59.83,
+      "date": "2027-01-01T10:31:10.420099+00:00",
+      "traction_score": 59.94,
       "meta": {
         "video_id": "G5C930or8lQ",
         "thumbnail": "https://i.ytimg.com/vi/G5C930or8lQ/mqdefault.jpg",
         "duration": "3:16:30",
-        "view_count": 5774
+        "view_count": 6013
       }
     },
     {
-      "id": "1f6e4d1a0e82",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "summary": "",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "author": "gregsadetsky",
-      "date": "2026-12-31T22:05:00+00:00",
-      "traction_score": 59.07,
+      "id": "06f92febcd01",
+      "source": "github",
+      "type": "repo",
+      "title": "mino-minomushi/NatuPy — 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "summary": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "author": "mino-minomushi",
+      "date": "2026-12-29T07:20:14+00:00",
+      "traction_score": 58.25,
       "meta": {
-        "hn_id": 51139410,
-        "points": 30,
-        "num_comments": 10,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "26e6b23cc7ac",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Grok 5 and River-1-Base",
-      "summary": "",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "author": "acossta",
-      "date": "2026-12-31T23:40:31+00:00",
-      "traction_score": 57.58,
-      "meta": {
-        "hn_id": 51140320,
-        "points": 47,
-        "num_comments": 1,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "1a02c5b1f82e",
-      "source": "youtube",
-      "type": "video",
-      "title": "The AI Race Changed Directions This Year",
-      "summary": "If you stopped following 2026 AI news after the 47th “this changes everything” headline, I get it. I'm Veronica (11 years in tech, 7 in ...",
-      "url": "https://www.youtube.com/watch?v=AWt9--Q_tYs",
-      "author": "Hey AI - Veronica",
-      "date": "2027-01-01T01:45:40.758601+00:00",
-      "traction_score": 57.53,
-      "meta": {
-        "video_id": "AWt9--Q_tYs",
-        "thumbnail": "https://i.ytimg.com/vi/AWt9--Q_tYs/mqdefault.jpg",
-        "duration": "19:20",
-        "view_count": 2612
-      }
-    },
-    {
-      "id": "303d661c5dd7",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Unkernel",
-      "summary": "https://github.com/pithings/unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "author": "ndr",
-      "date": "2027-01-01T00:35:26+00:00",
-      "traction_score": 57.13,
-      "meta": {
-        "hn_id": 51140847,
-        "points": 17,
-        "num_comments": 4,
-        "story_type": "story"
+        "stars": 1973,
+        "forks": 183,
+        "language": "Python",
+        "topics": [],
+        "full_name": "mino-minomushi/NatuPy"
       }
     },
     {
@@ -1337,10 +1219,10 @@
       "url": "https://github.com/colombo-77/Trapman",
       "author": "colombo-77",
       "date": "2026-12-28T20:59:58+00:00",
-      "traction_score": 56.56,
+      "traction_score": 57.86,
       "meta": {
-        "stars": 1360,
-        "forks": 180,
+        "stars": 1637,
+        "forks": 227,
         "language": "JavaScript",
         "topics": [
           "ai-agents",
@@ -1353,20 +1235,71 @@
       }
     },
     {
-      "id": "aa061589e47d",
-      "source": "youtube",
-      "type": "video",
-      "title": "The Biggest AI News of 2026 ! Open AI, Google, Anthropic & the future #google #trending #viral ",
-      "summary": "Hey everyone welcome back to our channel so today we going to be talking about the biggest AI news of 2026 so far open AI ...",
-      "url": "https://www.youtube.com/watch?v=2ME6xVNWZHA",
-      "author": "FunTastic Rayyan",
-      "date": "2027-01-01T01:45:40.758640+00:00",
-      "traction_score": 56.41,
+      "id": "907f92f5d2a6",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "summary": "",
+      "url": "https://opengamemaster.com/",
+      "author": "illegalbyte2",
+      "date": "2027-01-01T01:22:38+00:00",
+      "traction_score": 57.76,
       "meta": {
-        "video_id": "2ME6xVNWZHA",
-        "thumbnail": "https://i.ytimg.com/vi/2ME6xVNWZHA/mqdefault.jpg",
-        "duration": "9:15",
-        "view_count": 1774
+        "hn_id": 51141341,
+        "points": 36,
+        "num_comments": 30,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "ebe68fa8bc26",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "summary": "",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "author": "momentmaker",
+      "date": "2026-12-31T21:37:17+00:00",
+      "traction_score": 57.22,
+      "meta": {
+        "hn_id": 51139122,
+        "points": 104,
+        "num_comments": 13,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "cf06959e6fb6",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Bliss lies on the other side of boredom",
+      "summary": "",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "author": "saikatsg",
+      "date": "2026-12-31T18:36:08+00:00",
+      "traction_score": 56.51,
+      "meta": {
+        "hn_id": 51136895,
+        "points": 128,
+        "num_comments": 14,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "828bc45f602a",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "summary": "",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "author": "downbad_",
+      "date": "2026-12-31T14:36:05+00:00",
+      "traction_score": 56.51,
+      "meta": {
+        "hn_id": 51133319,
+        "points": 101,
+        "num_comments": 39,
+        "story_type": "story"
       }
     },
     {
@@ -1378,10 +1311,10 @@
       "url": "https://github.com/EddizEge/nobody",
       "author": "EddizEge",
       "date": "2026-12-27T20:51:38+00:00",
-      "traction_score": 56.39,
+      "traction_score": 56.47,
       "meta": {
-        "stars": 1251,
-        "forks": 211,
+        "stars": 1271,
+        "forks": 214,
         "language": "TypeScript",
         "topics": [
           "claude",
@@ -1394,6 +1327,23 @@
       }
     },
     {
+      "id": "aa061589e47d",
+      "source": "youtube",
+      "type": "video",
+      "title": "The Biggest AI News of 2026 ! Open AI, Google, Anthropic & the future #google #trending #viral ",
+      "summary": "Hey everyone welcome back to our channel so today we going to be talking about the biggest AI news of 2026 so far open AI ...",
+      "url": "https://www.youtube.com/watch?v=2ME6xVNWZHA",
+      "author": "FunTastic Rayyan",
+      "date": "2027-01-01T10:31:08.647082+00:00",
+      "traction_score": 56.41,
+      "meta": {
+        "video_id": "2ME6xVNWZHA",
+        "thumbnail": "https://i.ytimg.com/vi/2ME6xVNWZHA/mqdefault.jpg",
+        "duration": "9:15",
+        "view_count": 1774
+      }
+    },
+    {
       "id": "7f2021bfe255",
       "source": "github",
       "type": "repo",
@@ -1402,10 +1352,10 @@
       "url": "https://github.com/andrew-babo/gflow4ai",
       "author": "andrew-babo",
       "date": "2026-12-29T09:47:29+00:00",
-      "traction_score": 56.28,
+      "traction_score": 56.12,
       "meta": {
-        "stars": 2159,
-        "forks": 66,
+        "stars": 2165,
+        "forks": 68,
         "language": "TypeScript",
         "topics": [
           "ai-agents",
@@ -1418,24 +1368,6 @@
       }
     },
     {
-      "id": "06f92febcd01",
-      "source": "github",
-      "type": "repo",
-      "title": "mino-minomushi/NatuPy — 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "summary": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "url": "https://github.com/mino-minomushi/NatuPy",
-      "author": "mino-minomushi",
-      "date": "2026-12-29T07:20:14+00:00",
-      "traction_score": 56.06,
-      "meta": {
-        "stars": 1408,
-        "forks": 128,
-        "language": "Python",
-        "topics": [],
-        "full_name": "mino-minomushi/NatuPy"
-      }
-    },
-    {
       "id": "c37a32c7b07b",
       "source": "github",
       "type": "repo",
@@ -1444,65 +1376,105 @@
       "url": "https://github.com/andrewtdiz/anime-pilot",
       "author": "andrewtdiz",
       "date": "2026-12-26T03:51:49+00:00",
-      "traction_score": 55.85,
+      "traction_score": 55.96,
       "meta": {
-        "stars": 1362,
-        "forks": 153,
+        "stars": 1385,
+        "forks": 155,
         "language": "TypeScript",
         "topics": [],
         "full_name": "andrewtdiz/anime-pilot"
       }
     },
     {
-      "id": "39cb7b9b919e",
+      "id": "5ac4faad51f0",
       "source": "hackernews",
       "type": "story",
-      "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
-      "summary": "Big sadge. In September or so OpenAI granted 62,500 credits to Pro subscribers with an expiration date of 12/31. Naturally, I assumed that meant the end of the day!!! At 4 PM PST, my remaining 40,000 credits vanished and a bunch of tasks I had running in the background abruptly stopped. Also when I ",
-      "url": "https://news.ycombinator.com/item?id=51140704",
-      "author": "burnrate",
-      "date": "2027-01-01T00:19:34+00:00",
-      "traction_score": 55.52,
-      "meta": {
-        "hn_id": 51140704,
-        "points": 9,
-        "num_comments": 7,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "e6bbda500b62",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Hackers race to exploit newly found iPhone flaws",
+      "title": "Fil-C Forks",
       "summary": "",
-      "url": "https://www.rnz.co.nz/news/business/3397220/hackers-race-to-exploit-newly-found-iphone-flaws",
-      "author": "billybuckwheat",
-      "date": "2026-12-31T23:50:27+00:00",
-      "traction_score": 55.15,
+      "url": "https://fil-c.org/forks",
+      "author": "pizlonator",
+      "date": "2026-12-31T21:41:33+00:00",
+      "traction_score": 55.58,
       "meta": {
-        "hn_id": 51140421,
-        "points": 16,
-        "num_comments": 3,
+        "hn_id": 51139180,
+        "points": 130,
+        "num_comments": 5,
         "story_type": "story"
       }
     },
     {
-      "id": "788b72e2d785",
+      "id": "22eac8e12e6a",
       "source": "github",
       "type": "repo",
-      "title": "WindySha/WinDroid — Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-      "summary": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-      "url": "https://github.com/WindySha/WinDroid",
-      "author": "WindySha",
-      "date": "2026-12-28T08:46:30+00:00",
+      "title": "anomalyco/bleed — A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "url": "https://github.com/anomalyco/bleed",
+      "author": "anomalyco",
+      "date": "2026-12-29T14:47:44+00:00",
+      "traction_score": 54.69,
+      "meta": {
+        "stars": 1393,
+        "forks": 78,
+        "language": null,
+        "topics": [
+          "blood",
+          "design-tool",
+          "graphics-editor",
+          "local-first",
+          "mcp"
+        ],
+        "full_name": "anomalyco/bleed"
+      }
+    },
+    {
+      "id": "1f6e4d1a0e82",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "summary": "",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "author": "gregsadetsky",
+      "date": "2026-12-31T22:05:00+00:00",
+      "traction_score": 54.6,
+      "meta": {
+        "hn_id": 51139410,
+        "points": 58,
+        "num_comments": 12,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "225f7fa087c7",
+      "source": "hackernews",
+      "type": "story",
+      "title": "FreeBSD Is Ready for 2038",
+      "summary": "",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "author": "Brajeshwar",
+      "date": "2026-12-31T14:10:22+00:00",
+      "traction_score": 54.43,
+      "meta": {
+        "hn_id": 51132961,
+        "points": 63,
+        "num_comments": 43,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "7fb3b4675a53",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Gemini Neon Nerfed",
+      "summary": "",
+      "url": "https://www.nerfcheck.com",
+      "author": "frostbyte64",
+      "date": "2027-01-01T05:53:23+00:00",
       "traction_score": 54.08,
       "meta": {
-        "stars": 1313,
-        "forks": 78,
-        "language": "C++",
-        "topics": [],
-        "full_name": "WindySha/WinDroid"
+        "hn_id": 51143400,
+        "points": 26,
+        "num_comments": 3,
+        "story_type": "story"
       }
     },
     {
@@ -1514,47 +1486,13 @@
       "url": "https://github.com/Zefan-Cai/LastKV",
       "author": "Zefan-Cai",
       "date": "2026-12-30T04:50:30+00:00",
-      "traction_score": 53.85,
+      "traction_score": 53.92,
       "meta": {
-        "stars": 754,
-        "forks": 93,
+        "stars": 830,
+        "forks": 108,
         "language": "Python",
         "topics": [],
         "full_name": "Zefan-Cai/LastKV"
-      }
-    },
-    {
-      "id": "c8cec6a494bf",
-      "source": "hackernews",
-      "type": "story",
-      "title": "AI isn't out of control. Its CEOs are",
-      "summary": "",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "author": "HotGarbage",
-      "date": "2027-01-01T01:20:18+00:00",
-      "traction_score": 53.76,
-      "meta": {
-        "hn_id": 51141318,
-        "points": 9,
-        "num_comments": 2,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "34c16ac5f990",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "summary": "",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "author": "bookofjoe",
-      "date": "2026-12-29T13:33:18+00:00",
-      "traction_score": 53.52,
-      "meta": {
-        "hn_id": 51103500,
-        "points": 132,
-        "num_comments": 98,
-        "story_type": "story"
       }
     },
     {
@@ -1566,10 +1504,10 @@
       "url": "https://github.com/jotage0410/genealogia-brasil",
       "author": "jotage0410",
       "date": "2026-12-26T20:44:35+00:00",
-      "traction_score": 53.27,
+      "traction_score": 53.29,
       "meta": {
-        "stars": 598,
-        "forks": 222,
+        "stars": 600,
+        "forks": 223,
         "language": "Python",
         "topics": [
           "arquivos-publicos",
@@ -1582,20 +1520,20 @@
       }
     },
     {
-      "id": "0845d7e82658",
-      "source": "youtube",
-      "type": "video",
-      "title": "Project Lightning Talk:  Let’s Talk About Headlamp, the Extensible Open-Source... Emily Chen",
-      "summary": "Don't miss out! Join us at our next KubeCon + CloudNativeCon event in Salt Lake City, United States (Nov 9–12, 2026). Connect ...",
-      "url": "https://www.youtube.com/watch?v=MvRj4Jv2Hm8",
-      "author": "CNCF [Cloud Native Computing Foundation]",
-      "date": "2027-01-01T01:45:46.732684+00:00",
-      "traction_score": 53.04,
+      "id": "4fffc5ec00c4",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "summary": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself. Try me here: https://henrygetz.github.io/PhotoBomb3D/ I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of ",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "author": "photofold3d",
+      "date": "2027-01-01T06:00:27+00:00",
+      "traction_score": 53.07,
       "meta": {
-        "video_id": "MvRj4Jv2Hm8",
-        "thumbnail": "https://i.ytimg.com/vi/MvRj4Jv2Hm8/mqdefault.jpg",
-        "duration": "4:49",
-        "view_count": 553
+        "hn_id": 51143447,
+        "points": 33,
+        "num_comments": 1,
+        "story_type": "story"
       }
     },
     {
@@ -1607,31 +1545,13 @@
       "url": "https://github.com/ashhart/HKV",
       "author": "ashhart",
       "date": "2026-12-26T01:12:21+00:00",
-      "traction_score": 52.56,
+      "traction_score": 52.59,
       "meta": {
         "stars": 884,
-        "forks": 89,
+        "forks": 90,
         "language": "Python",
         "topics": [],
         "full_name": "ashhart/HKV"
-      }
-    },
-    {
-      "id": "1fb3b44546a5",
-      "source": "github",
-      "type": "repo",
-      "title": "SandAI-org/MAGI-2 — Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
-      "summary": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
-      "url": "https://github.com/SandAI-org/MAGI-2",
-      "author": "SandAI-org",
-      "date": "2026-12-28T14:07:39+00:00",
-      "traction_score": 52.07,
-      "meta": {
-        "stars": 829,
-        "forks": 76,
-        "language": "Python",
-        "topics": [],
-        "full_name": "SandAI-org/MAGI-2"
       }
     },
     {
@@ -1643,10 +1563,10 @@
       "url": "https://github.com/thumanggors/cancut",
       "author": "thumanggors",
       "date": "2026-12-28T04:40:20+00:00",
-      "traction_score": 51.66,
+      "traction_score": 52.42,
       "meta": {
-        "stars": 668,
-        "forks": 96,
+        "stars": 738,
+        "forks": 111,
         "language": "Rust",
         "topics": [
           "android",
@@ -1659,68 +1579,21 @@
       }
     },
     {
-      "id": "752fd86603f1",
+      "id": "1fb3b44546a5",
       "source": "github",
       "type": "repo",
-      "title": "gabrielbuzziv/social-farm — Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
-      "summary": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
-      "url": "https://github.com/gabrielbuzziv/social-farm",
-      "author": "gabrielbuzziv",
-      "date": "2026-12-30T15:40:12+00:00",
-      "traction_score": 51.07,
+      "title": "SandAI-org/MAGI-2 — Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+      "summary": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "author": "SandAI-org",
+      "date": "2026-12-28T14:07:39+00:00",
+      "traction_score": 52.02,
       "meta": {
-        "stars": 318,
-        "forks": 72,
-        "language": "TypeScript",
-        "topics": [],
-        "full_name": "gabrielbuzziv/social-farm"
-      }
-    },
-    {
-      "id": "cfb966fb5066",
-      "source": "github",
-      "type": "repo",
-      "title": "knottyapartme/gta6-pc-port-launcher —  GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server  browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repair & mod load  order. GTA6 PC launcher, GTA 6 installer, GTA VI mod launcher.",
-      "summary": "GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repair & mod load order. GTA6 PC launcher, GTA 6 installer, GTA VI mod launcher.",
-      "url": "https://github.com/knottyapartme/gta6-pc-port-launcher",
-      "author": "knottyapartme",
-      "date": "2026-12-30T18:08:48+00:00",
-      "traction_score": 50.76,
-      "meta": {
-        "stars": 318,
-        "forks": 52,
-        "language": "Rust",
-        "topics": [
-          "gta6-install",
-          "gta6-launcher",
-          "gta6-pc-gta-6-updated",
-          "gta6-pc-port-windows",
-          "gta6-release"
-        ],
-        "full_name": "knottyapartme/gta6-pc-port-launcher"
-      }
-    },
-    {
-      "id": "9f2c7a2aa157",
-      "source": "github",
-      "type": "repo",
-      "title": "s-kris/transfuse — A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
-      "summary": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
-      "url": "https://github.com/s-kris/transfuse",
-      "author": "s-kris",
-      "date": "2026-12-29T10:14:30+00:00",
-      "traction_score": 50.58,
-      "meta": {
-        "stars": 736,
-        "forks": 44,
+        "stars": 835,
+        "forks": 76,
         "language": "Python",
-        "topics": [
-          "api-client",
-          "blood-lang",
-          "http-client",
-          "postman-alternative"
-        ],
-        "full_name": "s-kris/transfuse"
+        "topics": [],
+        "full_name": "SandAI-org/MAGI-2"
       }
     },
     {
@@ -1732,12 +1605,139 @@
       "url": "https://aartaka.me/plaintext-formats.html",
       "author": "zdw",
       "date": "2026-12-29T15:18:35+00:00",
-      "traction_score": 50.19,
+      "traction_score": 51.95,
       "meta": {
         "hn_id": 51104900,
-        "points": 106,
-        "num_comments": 46,
+        "points": 133,
+        "num_comments": 64,
         "story_type": "story"
+      }
+    },
+    {
+      "id": "2baf1ddd4ae6",
+      "source": "hackernews",
+      "type": "story",
+      "title": "The Rest Is Noise",
+      "summary": "",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "author": "todsacerdoti",
+      "date": "2027-01-01T01:23:40+00:00",
+      "traction_score": 51.66,
+      "meta": {
+        "hn_id": 51141353,
+        "points": 30,
+        "num_comments": 5,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "46dad79cee12",
+      "source": "hackernews",
+      "type": "story",
+      "title": "1989 letter and EGA sprites found in unallocated sectors of Prince of Persia",
+      "summary": "",
+      "url": "https://github.com/0ldStaph/FloppoScope/blob/main/articles/prince-of-persia-1989/prince-of-persia-1990-floppy-1989-letter-art.md",
+      "author": "0ldStaph",
+      "date": "2027-01-01T05:03:08+00:00",
+      "traction_score": 50.72,
+      "meta": {
+        "hn_id": 51143096,
+        "points": 15,
+        "num_comments": 3,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "9f2c7a2aa157",
+      "source": "github",
+      "type": "repo",
+      "title": "s-kris/transfuse — A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "summary": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "url": "https://github.com/s-kris/transfuse",
+      "author": "s-kris",
+      "date": "2026-12-29T10:14:30+00:00",
+      "traction_score": 50.69,
+      "meta": {
+        "stars": 770,
+        "forks": 47,
+        "language": "Python",
+        "topics": [
+          "api-client",
+          "blood-lang",
+          "http-client",
+          "postman-alternative"
+        ],
+        "full_name": "s-kris/transfuse"
+      }
+    },
+    {
+      "id": "5003712b9bc8",
+      "source": "github",
+      "type": "repo",
+      "title": "donnascottp228/portpulse — Fast, zero-dependency CLI tool written in Go for checking TCP port availability and measuring endpoint latency.",
+      "summary": "Fast, zero-dependency CLI tool written in Go for checking TCP port availability and measuring endpoint latency.",
+      "url": "https://github.com/donnascottp228/portpulse",
+      "author": "donnascottp228",
+      "date": "2027-01-01T04:57:53+00:00",
+      "traction_score": 50.63,
+      "meta": {
+        "stars": 132,
+        "forks": 0,
+        "language": "Go",
+        "topics": [],
+        "full_name": "donnascottp228/portpulse"
+      }
+    },
+    {
+      "id": "0970bbffcdfa",
+      "source": "hackernews",
+      "type": "story",
+      "title": "We made a singular update to our math repo",
+      "summary": "",
+      "url": "https://twitter.com/danintheory/status/2138766014485864878",
+      "author": "nmwnmw",
+      "date": "2026-12-31T23:49:51+00:00",
+      "traction_score": 50.5,
+      "meta": {
+        "hn_id": 51140416,
+        "points": 35,
+        "num_comments": 4,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "42c5eca9fead",
+      "source": "hackernews",
+      "type": "story",
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "summary": "",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "author": "dverlaeckt80",
+      "date": "2026-12-28T14:56:43+00:00",
+      "traction_score": 50.39,
+      "meta": {
+        "hn_id": 51088569,
+        "points": 150,
+        "num_comments": 37,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "0c198663a656",
+      "source": "github",
+      "type": "repo",
+      "title": "kevinzhow/mili-tts — A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+      "summary": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+      "url": "https://github.com/kevinzhow/mili-tts",
+      "author": "kevinzhow",
+      "date": "2026-12-28T07:32:55+00:00",
+      "traction_score": 50.01,
+      "meta": {
+        "stars": 734,
+        "forks": 44,
+        "language": "Rust",
+        "topics": [],
+        "full_name": "kevinzhow/mili-tts"
       }
     },
     {
@@ -1749,9 +1749,9 @@
       "url": "https://github.com/every-app/openhawk",
       "author": "every-app",
       "date": "2026-12-28T18:16:03+00:00",
-      "traction_score": 49.93,
+      "traction_score": 49.9,
       "meta": {
-        "stars": 674,
+        "stars": 685,
         "forks": 46,
         "language": "TypeScript",
         "topics": [
@@ -1765,163 +1765,95 @@
       }
     },
     {
-      "id": "42c5eca9fead",
-      "source": "hackernews",
-      "type": "story",
-      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-      "summary": "",
-      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-      "author": "dverlaeckt80",
-      "date": "2026-12-28T14:56:43+00:00",
-      "traction_score": 49.9,
-      "meta": {
-        "hn_id": 51088569,
-        "points": 135,
-        "num_comments": 36,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "c29dbe662e33",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Grok 5 Scores 60 on Artificial Analysis",
-      "summary": "",
-      "url": "https://artificialanalysis.ai/models/grok-5",
-      "author": "waximabbax",
-      "date": "2026-12-31T21:58:27+00:00",
-      "traction_score": 49.89,
-      "meta": {
-        "hn_id": 51139338,
-        "points": 10,
-        "num_comments": 2,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "0c198663a656",
+      "id": "752fd86603f1",
       "source": "github",
       "type": "repo",
-      "title": "kevinzhow/mili-tts — A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
-      "summary": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
-      "url": "https://github.com/kevinzhow/mili-tts",
-      "author": "kevinzhow",
-      "date": "2026-12-28T07:32:55+00:00",
-      "traction_score": 49.65,
+      "title": "gabrielbuzziv/social-farm — Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "summary": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "url": "https://github.com/gabrielbuzziv/social-farm",
+      "author": "gabrielbuzziv",
+      "date": "2026-12-30T15:40:12+00:00",
+      "traction_score": 49.86,
       "meta": {
-        "stars": 695,
-        "forks": 41,
-        "language": "Python",
+        "stars": 321,
+        "forks": 76,
+        "language": "TypeScript",
         "topics": [],
-        "full_name": "kevinzhow/mili-tts"
+        "full_name": "gabrielbuzziv/social-farm"
       }
     },
     {
-      "id": "53aa342bd30e",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Firecracker for macOS",
-      "summary": "",
-      "url": "https://github.com/exoharness/firecracker-macos",
-      "author": "handfuloflight",
-      "date": "2026-12-31T23:20:07+00:00",
-      "traction_score": 49.46,
+      "id": "3cfcfec3177d",
+      "source": "youtube",
+      "type": "video",
+      "title": "Top Tech News 3rd Week 🔥 | September 2026 | AI, UPI, Samsung, TRAI & More",
+      "summary": "Tech News Hindi | Latest Tech News | AI News | Mobile & Gadget News | Weekly Tech News Welcome to CRAZYTECH!",
+      "url": "https://www.youtube.com/watch?v=4CjBDci58bg",
+      "author": "crazytech",
+      "date": "2027-01-01T10:31:10.420162+00:00",
+      "traction_score": 49.55,
       "meta": {
-        "hn_id": 51140099,
-        "points": 14,
-        "num_comments": 0,
-        "story_type": "story"
+        "video_id": "4CjBDci58bg",
+        "thumbnail": "https://i.ytimg.com/vi/4CjBDci58bg/mqdefault.jpg",
+        "duration": "7:06",
+        "view_count": 165
       }
     },
     {
-      "id": "65fdff0b64b9",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Don't Just Slopfork, Knork",
-      "summary": "",
-      "url": "https://sedimental.org/knork.html",
-      "author": "mhashemi",
-      "date": "2026-12-31T23:53:53+00:00",
-      "traction_score": 49.45,
-      "meta": {
-        "hn_id": 51140442,
-        "points": 7,
-        "num_comments": 1,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "32afb774e018",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Interesting Research from 1926",
-      "summary": "",
-      "url": "https://bcmullins.github.io/research-from-1926/",
-      "author": "wannabebarista",
-      "date": "2027-01-01T01:27:11+00:00",
-      "traction_score": 49.36,
-      "meta": {
-        "hn_id": 51141396,
-        "points": 4,
-        "num_comments": 1,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "93023e7b06a9",
+      "id": "cfb966fb5066",
       "source": "github",
       "type": "repo",
-      "title": "kelterkum/port-kestrel — ⚡ Fast, cross-platform CLI to inspect and kill processes hogging local ports.",
-      "summary": "⚡ Fast, cross-platform CLI to inspect and kill processes hogging local ports.",
-      "url": "https://github.com/kelterkum/port-kestrel",
-      "author": "kelterkum",
-      "date": "2026-12-31T19:21:03+00:00",
-      "traction_score": 49.2,
+      "title": "knottyapartme/gta6-pc-port-launcher —  GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server  browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repair & mod load  order. GTA6 PC launcher, GTA 6 installer, GTA VI mod launcher.",
+      "summary": "GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10/11 installer, mod manager & server browser for GTA VI / GTA 6 PC ports. SHA-256 verified installs, one-click Download Now, profiles, repair & mod load order. GTA6 PC launcher, GTA 6 installer, GTA VI mod launcher.",
+      "url": "https://github.com/knottyapartme/gta6-pc-port-launcher",
+      "author": "knottyapartme",
+      "date": "2026-12-30T18:08:48+00:00",
+      "traction_score": 49.19,
       "meta": {
-        "stars": 116,
-        "forks": 0,
-        "language": "Go",
+        "stars": 320,
+        "forks": 52,
+        "language": "Rust",
         "topics": [
-          "developer-tools",
-          "golang",
-          "networking",
-          "ports",
-          "portscan"
+          "gta6-install",
+          "gta6-launcher",
+          "gta6-pc-gta-6-updated",
+          "gta6-pc-port-windows",
+          "gta6-release"
         ],
-        "full_name": "kelterkum/port-kestrel"
+        "full_name": "knottyapartme/gta6-pc-port-launcher"
       }
     },
     {
-      "id": "bf9d4d980968",
+      "id": "35853dad6e10",
       "source": "hackernews",
       "type": "story",
-      "title": "My Life and Work (Book) \"By Henry Ford (1922)",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
       "summary": "",
-      "url": "https://www.gutenberg.org/cache/epub/7213/pg7213-images.html",
-      "author": "blindprogrammer",
-      "date": "2026-12-31T22:53:09+00:00",
-      "traction_score": 49.06,
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "author": "lokicik",
+      "date": "2026-12-31T15:09:57+00:00",
+      "traction_score": 48.98,
       "meta": {
-        "hn_id": 51139853,
-        "points": 5,
-        "num_comments": 3,
+        "hn_id": 51133798,
+        "points": 41,
+        "num_comments": 12,
         "story_type": "story"
       }
     },
     {
-      "id": "16bb247d59b2",
+      "id": "f257cc9ed255",
       "source": "hackernews",
       "type": "story",
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "title": "Why you can't get into big marathons anymore",
       "summary": "",
-      "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "author": "todsacerdoti",
-      "date": "2026-12-31T16:03:25+00:00",
-      "traction_score": 48.79,
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "author": "fidrelity",
+      "date": "2026-12-28T15:13:28+00:00",
+      "traction_score": 48.61,
       "meta": {
-        "hn_id": 51134572,
-        "points": 29,
-        "num_comments": 2,
+        "hn_id": 51088841,
+        "points": 53,
+        "num_comments": 97,
         "story_type": "story"
       }
     },
@@ -1934,9 +1866,9 @@
       "url": "https://github.com/SSS-Sunshine/QwenDive",
       "author": "SSS-Sunshine",
       "date": "2026-12-26T10:37:48+00:00",
-      "traction_score": 48.58,
+      "traction_score": 48.61,
       "meta": {
-        "stars": 433,
+        "stars": 437,
         "forks": 63,
         "language": "Python",
         "topics": [
@@ -1950,27 +1882,42 @@
       }
     },
     {
-      "id": "249338eaeefd",
+      "id": "dade84764c0d",
       "source": "github",
       "type": "repo",
-      "title": "kelterkum/env-kestrel — ⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
-      "summary": "⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
-      "url": "https://github.com/kelterkum/env-kestrel",
-      "author": "kelterkum",
-      "date": "2026-12-31T19:00:53+00:00",
-      "traction_score": 48.56,
+      "title": "ai-forever/Kandinsky3D — Image-to-3D Generation with PBR Materials",
+      "summary": "Image-to-3D Generation with PBR Materials",
+      "url": "https://github.com/ai-forever/Kandinsky3D",
+      "author": "ai-forever",
+      "date": "2026-12-29T23:02:26+00:00",
+      "traction_score": 48.45,
       "meta": {
-        "stars": 108,
-        "forks": 0,
-        "language": "Go",
+        "stars": 459,
+        "forks": 40,
+        "language": "Python",
         "topics": [
-          "automation",
-          "automation-framework",
-          "automation-highway",
-          "automation-testing",
-          "automation-tools"
+          "3d-generation",
+          "image-to-3d",
+          "mesh-generation"
         ],
-        "full_name": "kelterkum/env-kestrel"
+        "full_name": "ai-forever/Kandinsky3D"
+      }
+    },
+    {
+      "id": "f1e862fbafdd",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "summary": "",
+      "url": "https://github.com/RoanBrand/espix",
+      "author": "sohkamyung",
+      "date": "2026-12-31T05:17:39+00:00",
+      "traction_score": 48.07,
+      "meta": {
+        "hn_id": 51128948,
+        "points": 69,
+        "num_comments": 13,
+        "story_type": "story"
       }
     },
     {
@@ -1982,9 +1929,9 @@
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "author": "LayoutXML",
       "date": "2026-12-28T20:20:34+00:00",
-      "traction_score": 48.15,
+      "traction_score": 48.06,
       "meta": {
-        "stars": 561,
+        "stars": 564,
         "forks": 31,
         "language": "Python",
         "topics": [
@@ -1998,23 +1945,6 @@
       }
     },
     {
-      "id": "486f102ab2cc",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Wriston, Havelock, and the Return of Orality",
-      "summary": "",
-      "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
-      "author": "philbo",
-      "date": "2027-01-01T00:47:08+00:00",
-      "traction_score": 47.78,
-      "meta": {
-        "hn_id": 51140979,
-        "points": 6,
-        "num_comments": 0,
-        "story_type": "story"
-      }
-    },
-    {
       "id": "7f0c40982672",
       "source": "github",
       "type": "repo",
@@ -2023,13 +1953,47 @@
       "url": "https://github.com/aigamedev916/anime-body",
       "author": "aigamedev916",
       "date": "2026-12-27T13:19:08+00:00",
-      "traction_score": 47.58,
+      "traction_score": 47.94,
       "meta": {
-        "stars": 396,
-        "forks": 49,
+        "stars": 422,
+        "forks": 51,
         "language": "Rust",
         "topics": [],
         "full_name": "aigamedev916/anime-body"
+      }
+    },
+    {
+      "id": "1709c027b551",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Many Copies: Distributed Anna's Archive",
+      "summary": "",
+      "url": "https://manycopies.org/",
+      "author": "airhangerf15",
+      "date": "2027-01-01T05:16:56+00:00",
+      "traction_score": 47.76,
+      "meta": {
+        "hn_id": 51143183,
+        "points": 12,
+        "num_comments": 1,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "d1d5882fd410",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "summary": "",
+      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+      "author": "dxs",
+      "date": "2026-12-29T21:27:10+00:00",
+      "traction_score": 47.48,
+      "meta": {
+        "hn_id": 51110311,
+        "points": 94,
+        "num_comments": 24,
+        "story_type": "story"
       }
     },
     {
@@ -2041,30 +2005,13 @@
       "url": "https://github.com/andrewtdiz/anime-meadow",
       "author": "andrewtdiz",
       "date": "2026-12-28T16:52:25+00:00",
-      "traction_score": 47.2,
+      "traction_score": 47.34,
       "meta": {
-        "stars": 352,
-        "forks": 48,
+        "stars": 358,
+        "forks": 51,
         "language": "TypeScript",
         "topics": [],
         "full_name": "andrewtdiz/anime-meadow"
-      }
-    },
-    {
-      "id": "7b4e930e8f42",
-      "source": "hackernews",
-      "type": "story",
-      "title": "AI prevents racism by erasing races",
-      "summary": "",
-      "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
-      "author": "BenHelfand",
-      "date": "2026-12-31T23:46:35+00:00",
-      "traction_score": 46.44,
-      "meta": {
-        "hn_id": 51140384,
-        "points": 6,
-        "num_comments": 0,
-        "story_type": "story"
       }
     },
     {
@@ -2076,13 +2023,64 @@
       "url": "https://github.com/tuzuminami/symplect3d",
       "author": "tuzuminami",
       "date": "2026-12-27T01:39:36+00:00",
-      "traction_score": 46.37,
+      "traction_score": 47.31,
       "meta": {
-        "stars": 388,
-        "forks": 32,
+        "stars": 443,
+        "forks": 37,
         "language": "Rust",
         "topics": [],
         "full_name": "tuzuminami/symplect3d"
+      }
+    },
+    {
+      "id": "4d612198d784",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "summary": "",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "author": "1659447091",
+      "date": "2026-12-30T04:35:53+00:00",
+      "traction_score": 46.81,
+      "meta": {
+        "hn_id": 51114427,
+        "points": 73,
+        "num_comments": 25,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "c10212543a9c",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+      "summary": "",
+      "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+      "author": "Jimmc414",
+      "date": "2026-12-31T20:10:46+00:00",
+      "traction_score": 46.21,
+      "meta": {
+        "hn_id": 51138188,
+        "points": 21,
+        "num_comments": 5,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "6fd0cda70adf",
+      "source": "hackernews",
+      "type": "story",
+      "title": "MIT Propagator Network Prototype Updated for MIT/GNU Scheme 12.1",
+      "summary": "",
+      "url": "https://github.com/wavlabs/mit-propagator",
+      "author": "espeed",
+      "date": "2027-01-01T06:46:48+00:00",
+      "traction_score": 45.8,
+      "meta": {
+        "hn_id": 51143692,
+        "points": 5,
+        "num_comments": 1,
+        "story_type": "story"
       }
     },
     {
@@ -2093,7 +2091,7 @@
       "summary": "In this tutorial, I'll show you how to use ChatGPT Projects together with ScrapeAtlas to build a recurring open source project ...",
       "url": "https://www.youtube.com/watch?v=MWcl-4578d4",
       "author": "Scrape Atlas",
-      "date": "2027-01-01T01:45:46.732659+00:00",
+      "date": "2027-01-01T10:31:14.122537+00:00",
       "traction_score": 45.77,
       "meta": {
         "video_id": "MWcl-4578d4",
@@ -2103,72 +2101,19 @@
       }
     },
     {
-      "id": "1e08173e48de",
-      "source": "github",
-      "type": "repo",
-      "title": "dkaraush/tinytranslate — No description",
-      "summary": "",
-      "url": "https://github.com/dkaraush/tinytranslate",
-      "author": "dkaraush",
-      "date": "2026-12-28T22:19:30+00:00",
-      "traction_score": 45.35,
-      "meta": {
-        "stars": 267,
-        "forks": 36,
-        "language": "Rust",
-        "topics": [],
-        "full_name": "dkaraush/tinytranslate"
-      }
-    },
-    {
-      "id": "922d9cd6dce9",
-      "source": "youtube",
-      "type": "video",
-      "title": "OpenProject | Secure & Open-Source Project Management",
-      "summary": "Keep your project data secure with OpenProject! Explore open-source project management with on-premises hosting, data control ...",
-      "url": "https://www.youtube.com/watch?v=CVU59waaXyI",
-      "author": "PMO “PMOBytes” Bytes",
-      "date": "2027-01-01T01:45:46.732695+00:00",
-      "traction_score": 45.2,
-      "meta": {
-        "video_id": "CVU59waaXyI",
-        "thumbnail": "https://i.ytimg.com/vi/CVU59waaXyI/mqdefault.jpg",
-        "duration": "0:27",
-        "view_count": 36
-      }
-    },
-    {
-      "id": "c28d2c426794",
-      "source": "github",
-      "type": "repo",
-      "title": "TheOfficialFloW/Q-HEN — Android 15 for PlayStation Portal",
-      "summary": "Android 15 for PlayStation Portal",
-      "url": "https://github.com/TheOfficialFloW/Q-HEN",
-      "author": "TheOfficialFloW",
-      "date": "2026-12-29T12:40:11+00:00",
-      "traction_score": 44.89,
-      "meta": {
-        "stars": 270,
-        "forks": 25,
-        "language": "Rust",
-        "topics": [],
-        "full_name": "TheOfficialFloW/Q-HEN"
-      }
-    },
-    {
-      "id": "35db58bd3cdb",
+      "id": "16bb247d59b2",
       "source": "hackernews",
       "type": "story",
-      "title": "Show HN: Viz to show DNSSEC validation chains",
-      "summary": "This is a dnsviz alternative that is both faster and easier to understand. I hope you enjoy it!",
-      "url": "https://viz.evilbit.de/",
-      "author": "pawal",
-      "date": "2026-12-31T23:45:34+00:00",
-      "traction_score": 44.84,
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "summary": "",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "author": "todsacerdoti",
+      "date": "2026-12-31T16:03:25+00:00",
+      "traction_score": 45.13,
       "meta": {
-        "hn_id": 51140372,
-        "points": 4,
-        "num_comments": 0,
+        "hn_id": 51134572,
+        "points": 45,
+        "num_comments": 2,
         "story_type": "story"
       }
     },
@@ -2181,10 +2126,10 @@
       "url": "https://github.com/laroping/smooth-desktop",
       "author": "laroping",
       "date": "2026-12-28T08:20:57+00:00",
-      "traction_score": 44.46,
+      "traction_score": 44.77,
       "meta": {
-        "stars": 302,
-        "forks": 22,
+        "stars": 313,
+        "forks": 24,
         "language": "Rust",
         "topics": [
           "customization",
@@ -2197,6 +2142,65 @@
       }
     },
     {
+      "id": "3b9da714e7be",
+      "source": "github",
+      "type": "repo",
+      "title": "neko-legends/neko-animator — Animate any rigged 3D model: a timeline, IK for hands and feet, and pins that hold them in place.",
+      "summary": "Animate any rigged 3D model: a timeline, IK for hands and feet, and pins that hold them in place.",
+      "url": "https://github.com/neko-legends/neko-animator",
+      "author": "neko-legends",
+      "date": "2026-12-26T20:47:13+00:00",
+      "traction_score": 44.64,
+      "meta": {
+        "stars": 256,
+        "forks": 33,
+        "language": "TypeScript",
+        "topics": [],
+        "full_name": "neko-legends/neko-animator"
+      }
+    },
+    {
+      "id": "2eed062a710e",
+      "source": "hackernews",
+      "type": "story",
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "summary": "",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "author": "thunderbong",
+      "date": "2026-12-31T08:51:18+00:00",
+      "traction_score": 44.51,
+      "meta": {
+        "hn_id": 51130173,
+        "points": 52,
+        "num_comments": 4,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "4ea7e6157592",
+      "source": "github",
+      "type": "repo",
+      "title": "Callout-Studio/meet-callout-studio-video — Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+      "summary": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+      "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+      "author": "Callout-Studio",
+      "date": "2026-12-29T23:59:13+00:00",
+      "traction_score": 44.46,
+      "meta": {
+        "stars": 244,
+        "forks": 24,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "behind-the-scenes",
+          "callout-studio",
+          "motion-graphics",
+          "obsidian"
+        ],
+        "full_name": "Callout-Studio/meet-callout-studio-video"
+      }
+    },
+    {
       "id": "c58335b7b1cb",
       "source": "github",
       "type": "repo",
@@ -2205,9 +2209,9 @@
       "url": "https://github.com/resarytrew/bookworm",
       "author": "resarytrew",
       "date": "2026-12-26T03:27:41+00:00",
-      "traction_score": 44.35,
+      "traction_score": 44.38,
       "meta": {
-        "stars": 276,
+        "stars": 278,
         "forks": 26,
         "language": "TypeScript",
         "topics": [
@@ -2221,24 +2225,6 @@
       }
     },
     {
-      "id": "3b9da714e7be",
-      "source": "github",
-      "type": "repo",
-      "title": "neko-legends/neko-animator — Animate any rigged 3D model: a timeline, IK for hands and feet, and pins that hold them in place.",
-      "summary": "Animate any rigged 3D model: a timeline, IK for hands and feet, and pins that hold them in place.",
-      "url": "https://github.com/neko-legends/neko-animator",
-      "author": "neko-legends",
-      "date": "2026-12-26T20:47:13+00:00",
-      "traction_score": 44.13,
-      "meta": {
-        "stars": 236,
-        "forks": 31,
-        "language": "TypeScript",
-        "topics": [],
-        "full_name": "neko-legends/neko-animator"
-      }
-    },
-    {
       "id": "f066cff1e9f2",
       "source": "github",
       "type": "repo",
@@ -2247,13 +2233,78 @@
       "url": "https://github.com/r00tw00t/AnviLLM",
       "author": "r00tw00t",
       "date": "2026-12-26T12:05:46+00:00",
-      "traction_score": 43.57,
+      "traction_score": 43.8,
       "meta": {
-        "stars": 305,
-        "forks": 16,
+        "stars": 311,
+        "forks": 17,
         "language": "Rust",
         "topics": [],
         "full_name": "r00tw00t/AnviLLM"
+      }
+    },
+    {
+      "id": "50db8ef63074",
+      "source": "github",
+      "type": "repo",
+      "title": "sunmodza/picgrep — Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "summary": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "url": "https://github.com/sunmodza/picgrep",
+      "author": "sunmodza",
+      "date": "2026-12-29T18:36:56+00:00",
+      "traction_score": 43.78,
+      "meta": {
+        "stars": 343,
+        "forks": 11,
+        "language": "Rust",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude-code",
+          "cli",
+          "clip"
+        ],
+        "full_name": "sunmodza/picgrep"
+      }
+    },
+    {
+      "id": "93023e7b06a9",
+      "source": "github",
+      "type": "repo",
+      "title": "kelterkum/port-kestrel — ⚡ Fast, cross-platform CLI to inspect and kill processes hogging local ports.",
+      "summary": "⚡ Fast, cross-platform CLI to inspect and kill processes hogging local ports.",
+      "url": "https://github.com/kelterkum/port-kestrel",
+      "author": "kelterkum",
+      "date": "2026-12-31T19:21:03+00:00",
+      "traction_score": 43.68,
+      "meta": {
+        "stars": 158,
+        "forks": 0,
+        "language": "Go",
+        "topics": [
+          "developer-tools",
+          "golang",
+          "networking",
+          "ports",
+          "portscan"
+        ],
+        "full_name": "kelterkum/port-kestrel"
+      }
+    },
+    {
+      "id": "bab94c97f3bc",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Dumping ATSC 3.0 keys and watching encrypted NextGen TV with a HackRF (almost)",
+      "summary": "",
+      "url": "https://xusheng.dev/posts/atsc3-hackrf/",
+      "author": "ledoge",
+      "date": "2027-01-01T04:07:34+00:00",
+      "traction_score": 43.55,
+      "meta": {
+        "hn_id": 51142754,
+        "points": 10,
+        "num_comments": 0,
+        "story_type": "story"
       }
     },
     {
@@ -2265,13 +2316,37 @@
       "url": "https://github.com/JoasASantos/NeuroArtex",
       "author": "JoasASantos",
       "date": "2026-12-28T08:58:57+00:00",
-      "traction_score": 43.4,
+      "traction_score": 43.48,
       "meta": {
-        "stars": 129,
-        "forks": 61,
+        "stars": 132,
+        "forks": 62,
         "language": "Go",
         "topics": [],
         "full_name": "JoasASantos/NeuroArtex"
+      }
+    },
+    {
+      "id": "249338eaeefd",
+      "source": "github",
+      "type": "repo",
+      "title": "kelterkum/env-kestrel — ⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
+      "summary": "⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
+      "url": "https://github.com/kelterkum/env-kestrel",
+      "author": "kelterkum",
+      "date": "2026-12-31T19:00:53+00:00",
+      "traction_score": 43.34,
+      "meta": {
+        "stars": 153,
+        "forks": 0,
+        "language": "Go",
+        "topics": [
+          "automation",
+          "automation-framework",
+          "automation-highway",
+          "automation-testing",
+          "automation-tools"
+        ],
+        "full_name": "kelterkum/env-kestrel"
       }
     },
     {
@@ -2283,7 +2358,7 @@
       "url": "https://github.com/HHAKOBIAN/claudus",
       "author": "HHAKOBIAN",
       "date": "2026-12-28T13:41:45+00:00",
-      "traction_score": 43.34,
+      "traction_score": 43.26,
       "meta": {
         "stars": 342,
         "forks": 11,
@@ -2299,129 +2374,94 @@
       }
     },
     {
-      "id": "1437068c2863",
+      "id": "8c55f8bfac7c",
+      "source": "hackernews",
+      "type": "story",
+      "title": "A new generation of futexes",
+      "summary": "",
+      "url": "https://lwn.net/Articles/1102988/",
+      "author": "Georgelemental",
+      "date": "2026-12-31T05:56:41+00:00",
+      "traction_score": 43.17,
+      "meta": {
+        "hn_id": 51129161,
+        "points": 55,
+        "num_comments": 3,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "f32c63bba42a",
       "source": "github",
       "type": "repo",
-      "title": "context-dot-dev/tablextract — Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
-      "summary": "Turn messy HTML and text-based PDF tables into clean JSON with a 39 KB model. Runs offline in Node.js and browsers. No API key required.",
-      "url": "https://github.com/context-dot-dev/tablextract",
-      "author": "context-dot-dev",
-      "date": "2026-12-27T16:12:11+00:00",
-      "traction_score": 42.73,
+      "title": "iagoesteevezz/toysRust — A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "summary": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "author": "iagoesteevezz",
+      "date": "2026-12-27T13:01:40+00:00",
+      "traction_score": 43.12,
       "meta": {
-        "stars": 232,
-        "forks": 18,
-        "language": "TypeScript",
+        "stars": 378,
+        "forks": 9,
+        "language": "Rust",
         "topics": [
-          "cli",
-          "html-tables",
-          "json",
-          "offline",
-          "pdf-tables"
+          "color-picker",
+          "command-palette",
+          "fancyzones",
+          "keyboard-remapping",
+          "launcher"
         ],
-        "full_name": "context-dot-dev/tablextract"
+        "full_name": "iagoesteevezz/toysRust"
       }
     },
     {
-      "id": "c0e0422b4e86",
+      "id": "a828bb3d47c4",
       "source": "hackernews",
       "type": "story",
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "title": "TinyGo on a Macintosh Plus",
       "summary": "",
-      "url": "https://foxmot.com/",
-      "author": "pell",
-      "date": "2026-12-29T14:11:20+00:00",
-      "traction_score": 42.65,
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "author": "davecheney",
+      "date": "2026-12-30T20:44:14+00:00",
+      "traction_score": 42.18,
       "meta": {
-        "hn_id": 51103957,
-        "points": 41,
-        "num_comments": 17,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "d1d5882fd410",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-      "summary": "",
-      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
-      "author": "dxs",
-      "date": "2026-12-29T21:27:10+00:00",
-      "traction_score": 41.6,
-      "meta": {
-        "hn_id": 51110311,
+        "hn_id": 51124141,
         "points": 42,
-        "num_comments": 10,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "6adcfacbd83e",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "summary": "",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "author": "speckx",
-      "date": "2026-12-29T15:33:06+00:00",
-      "traction_score": 41.41,
-      "meta": {
-        "hn_id": 51105134,
-        "points": 41,
-        "num_comments": 11,
-        "story_type": "story"
-      }
-    },
-    {
-      "id": "264c6740160b",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Simulation of Gravitation",
-      "summary": "",
-      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-      "author": "ibobev",
-      "date": "2026-12-29T21:01:40+00:00",
-      "traction_score": 41.25,
-      "meta": {
-        "hn_id": 51109911,
-        "points": 49,
         "num_comments": 7,
         "story_type": "story"
       }
     },
     {
-      "id": "63971e71ebc7",
-      "source": "github",
-      "type": "repo",
-      "title": "martinezehw992/kping — Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pure Go.",
-      "summary": "Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pure Go.",
-      "url": "https://github.com/martinezehw992/kping",
-      "author": "martinezehw992",
-      "date": "2026-12-31T06:16:14+00:00",
-      "traction_score": 40.82,
+      "id": "5421f2f509a6",
+      "source": "hackernews",
+      "type": "story",
+      "title": "1950s television – 6 channels, live streaming",
+      "summary": "",
+      "url": "https://1950stelevision.com/",
+      "author": "ggm",
+      "date": "2026-12-28T03:33:53+00:00",
+      "traction_score": 40.98,
       "meta": {
-        "stars": 139,
-        "forks": 0,
-        "language": "Go",
-        "topics": [],
-        "full_name": "martinezehw992/kping"
+        "hn_id": 51081370,
+        "points": 42,
+        "num_comments": 12,
+        "story_type": "story"
       }
     },
     {
-      "id": "ccded48b3857",
+      "id": "1b7bcd3f8629",
       "source": "hackernews",
       "type": "story",
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "summary": "Hey there! For three and a half years I've wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most imp",
-      "url": "https://github.com/pgmesa/raxis",
-      "author": "pgmesa",
-      "date": "2026-12-30T14:05:21+00:00",
-      "traction_score": 40.0,
+      "title": "Decline of beavers might be responsible for the link between Uralic languages",
+      "summary": "",
+      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+      "author": "0xdada",
+      "date": "2026-12-31T11:20:51+00:00",
+      "traction_score": 39.92,
       "meta": {
-        "hn_id": 51119028,
-        "points": 48,
-        "num_comments": 2,
+        "hn_id": 51131345,
+        "points": 30,
+        "num_comments": 1,
         "story_type": "story"
       }
     },
@@ -2434,10 +2474,10 @@
       "url": "https://github.com/boracomet/goatbase",
       "author": "boracomet",
       "date": "2026-12-29T22:14:50+00:00",
-      "traction_score": 39.84,
+      "traction_score": 39.6,
       "meta": {
-        "stars": 125,
-        "forks": 10,
+        "stars": 126,
+        "forks": 11,
         "language": "Go",
         "topics": [
           "baas",
@@ -2450,20 +2490,27 @@
       }
     },
     {
-      "id": "e2b7f12e8796",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Eliminating Dead Code: Strategies and Risks",
-      "summary": "",
-      "url": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
-      "author": "jruohonen",
-      "date": "2026-12-29T12:45:45+00:00",
-      "traction_score": 37.75,
+      "id": "220fbfd245fe",
+      "source": "github",
+      "type": "repo",
+      "title": "boostguy/edgeway — Local proxy without VPS, base on circumvention research. Maybe another useless AI slop",
+      "summary": "Local proxy without VPS, base on circumvention research. Maybe another useless AI slop",
+      "url": "https://github.com/boostguy/edgeway",
+      "author": "boostguy",
+      "date": "2026-12-29T03:29:06+00:00",
+      "traction_score": 39.56,
       "meta": {
-        "hn_id": 51102844,
-        "points": 20,
-        "num_comments": 10,
-        "story_type": "story"
+        "stars": 118,
+        "forks": 15,
+        "language": "Go",
+        "topics": [
+          "circumvention",
+          "doh",
+          "dpi",
+          "golang",
+          "proxy"
+        ],
+        "full_name": "boostguy/edgeway"
       }
     },
     {
@@ -2475,9 +2522,9 @@
       "url": "https://github.com/bi-box/nano-os",
       "author": "bi-box",
       "date": "2026-12-26T14:46:30+00:00",
-      "traction_score": 37.73,
+      "traction_score": 37.76,
       "meta": {
-        "stars": 116,
+        "stars": 117,
         "forks": 8,
         "language": "Go",
         "topics": [
@@ -2491,45 +2538,72 @@
       }
     },
     {
-      "id": "220fbfd245fe",
-      "source": "github",
-      "type": "repo",
-      "title": "boostguy/edgeway — Local proxy without VPS, base on circumvention research. Maybe another useless AI slop",
-      "summary": "Local proxy without VPS, base on circumvention research. Maybe another useless AI slop",
-      "url": "https://github.com/boostguy/edgeway",
-      "author": "boostguy",
-      "date": "2026-12-29T03:29:06+00:00",
-      "traction_score": 37.28,
+      "id": "06689b5286f5",
+      "source": "hackernews",
+      "type": "story",
+      "title": "BeanDeck: A Z80 Cyberdeck",
+      "summary": "",
+      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+      "author": "Kushvinthe",
+      "date": "2026-12-29T04:15:32+00:00",
+      "traction_score": 37.6,
       "meta": {
-        "stars": 84,
-        "forks": 10,
-        "language": "Go",
-        "topics": [
-          "circumvention",
-          "doh",
-          "dpi",
-          "golang",
-          "proxy"
-        ],
-        "full_name": "boostguy/edgeway"
+        "hn_id": 51098782,
+        "points": 33,
+        "num_comments": 5,
+        "story_type": "story"
       }
     },
     {
-      "id": "2da35273fe43",
+      "id": "63971e71ebc7",
       "source": "github",
       "type": "repo",
-      "title": "feyzilim/FindASO — Self-hosted App Store keyword discovery, rank tracking and app research for macOS and Docker. Includes local MCP support for Claude and Codex.",
-      "summary": "Self-hosted App Store keyword discovery, rank tracking and app research for macOS and Docker. Includes local MCP support for Claude and Codex.",
-      "url": "https://github.com/feyzilim/FindASO",
-      "author": "feyzilim",
-      "date": "2026-12-28T19:01:27+00:00",
-      "traction_score": 36.74,
+      "title": "martinezehw992/kping — Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pure Go.",
+      "summary": "Fast, concurrent HTTP/HTTPS endpoint health & latency CLI monitor written in pure Go.",
+      "url": "https://github.com/martinezehw992/kping",
+      "author": "martinezehw992",
+      "date": "2026-12-31T06:16:14+00:00",
+      "traction_score": 37.6,
       "meta": {
-        "stars": 77,
-        "forks": 10,
+        "stars": 139,
+        "forks": 0,
         "language": "Go",
         "topics": [],
-        "full_name": "feyzilim/FindASO"
+        "full_name": "martinezehw992/kping"
+      }
+    },
+    {
+      "id": "4710e555ee4e",
+      "source": "hackernews",
+      "type": "story",
+      "title": "The Art of Spying",
+      "summary": "",
+      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "author": "jger15",
+      "date": "2026-12-31T10:40:51+00:00",
+      "traction_score": 37.59,
+      "meta": {
+        "hn_id": 51130998,
+        "points": 31,
+        "num_comments": 0,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "1dfd8bfe82c7",
+      "source": "hackernews",
+      "type": "story",
+      "title": "First year of Paseo, and what's next",
+      "summary": "",
+      "url": "https://paseo.sh/blog/first-year-of-paseo",
+      "author": "boudra",
+      "date": "2026-12-29T14:07:57+00:00",
+      "traction_score": 37.28,
+      "meta": {
+        "hn_id": 51103908,
+        "points": 22,
+        "num_comments": 8,
+        "story_type": "story"
       }
     },
     {
@@ -2541,9 +2615,9 @@
       "url": "https://github.com/JosTheDude/tailguard",
       "author": "JosTheDude",
       "date": "2026-12-26T05:01:55+00:00",
-      "traction_score": 35.87,
+      "traction_score": 35.91,
       "meta": {
-        "stars": 124,
+        "stars": 125,
         "forks": 3,
         "language": "Go",
         "topics": [
@@ -2557,6 +2631,40 @@
       }
     },
     {
+      "id": "e74ede4eedff",
+      "source": "hackernews",
+      "type": "story",
+      "title": "\"Read Kierkegaard. and Flush.\"",
+      "summary": "",
+      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "author": "NaOH",
+      "date": "2026-12-29T19:37:40+00:00",
+      "traction_score": 35.47,
+      "meta": {
+        "hn_id": 51108697,
+        "points": 31,
+        "num_comments": 2,
+        "story_type": "story"
+      }
+    },
+    {
+      "id": "9c955f5115a7",
+      "source": "hackernews",
+      "type": "story",
+      "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
+      "summary": "",
+      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
+      "author": "bookofjoe",
+      "date": "2026-12-30T13:40:59+00:00",
+      "traction_score": 34.71,
+      "meta": {
+        "hn_id": 51118775,
+        "points": 20,
+        "num_comments": 2,
+        "story_type": "story"
+      }
+    },
+    {
       "id": "04f7cd5e4721",
       "source": "github",
       "type": "repo",
@@ -2565,9 +2673,9 @@
       "url": "https://github.com/ChampionTyrant/gta-6-vodka-pc",
       "author": "ChampionTyrant",
       "date": "2026-12-29T13:29:50+00:00",
-      "traction_score": 33.57,
+      "traction_score": 33.24,
       "meta": {
-        "stars": 142,
+        "stars": 141,
         "forks": 0,
         "language": "Go",
         "topics": [
@@ -2581,54 +2689,243 @@
       }
     },
     {
-      "id": "ff4d3573024d",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
-      "summary": "",
-      "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
-      "author": "subaelyo",
-      "date": "2026-12-29T04:54:48+00:00",
-      "traction_score": 31.77,
+      "id": "b94726b47d5e",
+      "source": "news",
+      "type": "article",
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "author": "Scott Gilbertson",
+      "date": "2027-01-01T10:00:00+00:00",
+      "traction_score": 32.51,
       "meta": {
-        "hn_id": 51099077,
-        "points": 19,
-        "num_comments": 1,
-        "story_type": "story"
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
       }
     },
     {
-      "id": "e3c48d2e3508",
-      "source": "hackernews",
-      "type": "story",
-      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
-      "summary": "",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
-      "author": "surprisetalk",
-      "date": "2026-12-29T12:20:07+00:00",
-      "traction_score": 31.26,
+      "id": "54f4cea90755",
+      "source": "news",
+      "type": "article",
+      "title": "Until breathing feels good",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "author": "Rich Larson",
+      "date": "2027-01-01T10:00:00+00:00",
+      "traction_score": 32.51,
       "meta": {
-        "hn_id": 51102564,
-        "points": 16,
-        "num_comments": 1,
-        "story_type": "story"
+        "feed_title": "MIT Technology Review",
+        "feed_url": "https://www.technologyreview.com/feed/"
       }
     },
     {
-      "id": "d76b446d4179",
-      "source": "hackernews",
-      "type": "story",
-      "title": "How much do megapixels matter when making pictures?",
-      "summary": "",
-      "url": "https://ian-kydd-miller.com/2026/12/27/how-much-do-megapixels-really-matter-when-making-pictures/",
-      "author": "DamonHD",
-      "date": "2026-12-27T20:39:32+00:00",
-      "traction_score": 27.07,
+      "id": "9f79b635c8b2",
+      "source": "news",
+      "type": "article",
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "author": "Boutayna Chokrane",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
       "meta": {
-        "hn_id": 51077970,
-        "points": 7,
-        "num_comments": 1,
-        "story_type": "story"
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "f9d82c69180f",
+      "source": "news",
+      "type": "article",
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "50280d17713e",
+      "source": "news",
+      "type": "article",
+      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+      "url": "https://www.wired.com/story/google-workspace-promo-code/",
+      "author": "Luke Larsen",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "18f1162e43f8",
+      "source": "news",
+      "type": "article",
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "f164c739b161",
+      "source": "news",
+      "type": "article",
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
+      "author": "Gear Team",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "1714f1b75841",
+      "source": "news",
+      "type": "article",
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "ce92aa342403",
+      "source": "news",
+      "type": "article",
+      "title": "Dell Coupon Codes: 20% Off for January 2027",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "url": "https://www.wired.com/story/dell-coupon-code/",
+      "author": "Luke Larsen",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "368177975641",
+      "source": "news",
+      "type": "article",
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "94bb2cb798ea",
+      "source": "news",
+      "type": "article",
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "a0700ca1733a",
+      "source": "news",
+      "type": "article",
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "ee3e402db214",
+      "source": "news",
+      "type": "article",
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "6ae5b5ca49d7",
+      "source": "news",
+      "type": "article",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "ba13d91890c3",
+      "source": "news",
+      "type": "article",
+      "title": "eBay Coupons: 20% Off in January 2027",
+      "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+      "url": "https://www.wired.com/story/ebay-coupon-code/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
+      }
+    },
+    {
+      "id": "2e68746f9a56",
+      "source": "news",
+      "type": "article",
+      "title": "20% Off Samsung Promo Code | January 2027",
+      "summary": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
+      "url": "https://www.wired.com/story/samsung-promo-codes/",
+      "author": "Molly Higgins",
+      "date": "2027-01-01T06:00:00+00:00",
+      "traction_score": 27.5,
+      "meta": {
+        "feed_title": "WIRED",
+        "feed_url": "https://www.wired.com/feed/rss"
       }
     },
     {
@@ -2640,7 +2937,7 @@
       "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "author": "Justine Calma",
       "date": "2026-12-31T14:24:54-05:00",
-      "traction_score": 25.58,
+      "traction_score": 18.7,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -2655,7 +2952,7 @@
       "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
       "author": "Jacek Krywko",
       "date": "2026-12-31T13:00:55+00:00",
-      "traction_score": 20.22,
+      "traction_score": 15.47,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -2670,7 +2967,7 @@
       "url": "https://www.theverge.com/tech/1063368/art-2026-best",
       "author": "Verge Staff",
       "date": "2026-12-31T08:00:00-05:00",
-      "traction_score": 20.21,
+      "traction_score": 15.46,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -2685,7 +2982,7 @@
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "author": "Justine Calma",
       "date": "2026-12-31T07:00:00-05:00",
-      "traction_score": 19.54,
+      "traction_score": 15.06,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -2700,25 +2997,10 @@
       "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
       "author": "Lawrence Ulrich",
       "date": "2026-12-31T07:00:00-05:00",
-      "traction_score": 19.54,
+      "traction_score": 15.06,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
-      }
-    },
-    {
-      "id": "27f4b79ddc58",
-      "source": "news",
-      "type": "article",
-      "title": "6 App Settings I Changed for a Better New Year",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "author": "Reece Rogers",
-      "date": "2026-12-31T12:00:00+00:00",
-      "traction_score": 19.54,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
       }
     },
     {
@@ -2730,145 +3012,10 @@
       "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
       "author": "Jonathan M. Gitlin",
       "date": "2026-12-31T12:00:03+00:00",
-      "traction_score": 19.54,
+      "traction_score": 15.06,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
-      }
-    },
-    {
-      "id": "36ea670c8326",
-      "source": "news",
-      "type": "article",
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "author": "Henri Robbins",
-      "date": "2026-12-31T11:30:00+00:00",
-      "traction_score": 19.22,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "9cb5a4ad8c6b",
-      "source": "news",
-      "type": "article",
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-      "url": "https://www.wired.com/story/best-air-purifiers/",
-      "author": "Molly Higgins",
-      "date": "2026-12-31T11:30:00+00:00",
-      "traction_score": 19.22,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "a5f896a511ec",
-      "source": "news",
-      "type": "article",
-      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-      "author": "Chris Haslam",
-      "date": "2026-12-31T11:15:00+00:00",
-      "traction_score": 19.06,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "5f0f4a94ac17",
-      "source": "news",
-      "type": "article",
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "author": "Reece Rogers",
-      "date": "2026-12-31T11:00:00+00:00",
-      "traction_score": 18.91,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "d0bfbccf13fe",
-      "source": "news",
-      "type": "article",
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "author": "Kate Knibbs",
-      "date": "2026-12-31T11:00:00+00:00",
-      "traction_score": 18.91,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "82353d44c8e2",
-      "source": "news",
-      "type": "article",
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "author": "Joshua Winowiecki",
-      "date": "2026-12-31T10:30:00+00:00",
-      "traction_score": 18.6,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "59cbf583aa32",
-      "source": "news",
-      "type": "article",
-      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
-      "url": "https://www.wired.com/gallery/best-travel-cameras/",
-      "author": "Scott Gilbertson",
-      "date": "2026-12-31T10:15:00+00:00",
-      "traction_score": 18.46,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "1e2ddfa65fe3",
-      "source": "news",
-      "type": "article",
-      "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-      "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
-      "url": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
-      "author": "Les Shu",
-      "date": "2026-12-31T10:01:00+00:00",
-      "traction_score": 18.32,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "175eb0ae16b0",
-      "source": "news",
-      "type": "article",
-      "title": "The QR Code Backlash Is Back",
-      "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
-      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
-      "author": "Kate O'Flaherty",
-      "date": "2026-12-31T10:00:00+00:00",
-      "traction_score": 18.31,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
       }
     },
     {
@@ -2880,7 +3027,7 @@
       "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
       "author": "Amy Nordrum",
       "date": "2026-12-31T10:00:00+00:00",
-      "traction_score": 18.31,
+      "traction_score": 14.32,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -2895,7 +3042,7 @@
       "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
       "author": "Justine Calma",
       "date": "2026-12-30T17:59:07-05:00",
-      "traction_score": 13.57,
+      "traction_score": 11.46,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -2910,7 +3057,7 @@
       "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
       "author": "Jennifer Ouellette",
       "date": "2026-12-30T21:07:58+00:00",
-      "traction_score": 13.03,
+      "traction_score": 11.14,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -2925,7 +3072,7 @@
       "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
       "author": "John Timmer",
       "date": "2026-12-30T20:12:33+00:00",
-      "traction_score": 12.79,
+      "traction_score": 10.99,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -2940,7 +3087,7 @@
       "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
       "author": "Richard Lawler",
       "date": "2026-12-30T13:25:25-05:00",
-      "traction_score": 12.34,
+      "traction_score": 10.72,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -2955,7 +3102,7 @@
       "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
       "author": "Emma Roth",
       "date": "2026-12-30T10:23:46-05:00",
-      "traction_score": 11.69,
+      "traction_score": 10.32,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -2970,7 +3117,7 @@
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "author": "Jess Weatherbed",
       "date": "2026-12-30T09:28:47-05:00",
-      "traction_score": 11.51,
+      "traction_score": 10.21,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -2985,7 +3132,7 @@
       "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
       "author": "Sheena Vasani",
       "date": "2026-12-30T09:00:00-05:00",
-      "traction_score": 11.42,
+      "traction_score": 10.16,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -3000,7 +3147,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "author": "Elizabeth Lopatto",
       "date": "2026-12-30T08:00:00-05:00",
-      "traction_score": 11.24,
+      "traction_score": 10.05,
       "meta": {
         "feed_title": "The Verge",
         "feed_url": "https://www.theverge.com/rss/index.xml"
@@ -3015,7 +3162,7 @@
       "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
       "author": "Scharon Harding",
       "date": "2026-12-30T13:00:27+00:00",
-      "traction_score": 11.24,
+      "traction_score": 10.05,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3030,85 +3177,10 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
       "author": "Jon Brodkin",
       "date": "2026-12-30T12:00:04+00:00",
-      "traction_score": 11.07,
+      "traction_score": 9.95,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
-      }
-    },
-    {
-      "id": "bfde92b8be19",
-      "source": "news",
-      "type": "article",
-      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "author": "Nathaniel Janowitz",
-      "date": "2026-12-30T11:30:00+00:00",
-      "traction_score": 10.99,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "c9465407a770",
-      "source": "news",
-      "type": "article",
-      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "author": "Molly Higgins",
-      "date": "2026-12-30T11:30:00+00:00",
-      "traction_score": 10.99,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "2092f85cebb5",
-      "source": "news",
-      "type": "article",
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "author": "Matt Burgess",
-      "date": "2026-12-30T11:00:00+00:00",
-      "traction_score": 10.92,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "8e71b449494f",
-      "source": "news",
-      "type": "article",
-      "title": "Focal Diva Mezza Utopia Review: A Class of One",
-      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-      "author": "John Brandon",
-      "date": "2026-12-30T11:00:00+00:00",
-      "traction_score": 10.92,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
-      }
-    },
-    {
-      "id": "c9ba74e6def3",
-      "source": "news",
-      "type": "article",
-      "title": "The Year That MAHA Crashed and Burned",
-      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
-      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
-      "author": "Miles Klee",
-      "date": "2026-12-30T11:00:00+00:00",
-      "traction_score": 10.92,
-      "meta": {
-        "feed_title": "WIRED",
-        "feed_url": "https://www.wired.com/feed/rss"
       }
     },
     {
@@ -3120,7 +3192,7 @@
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "author": "Christina Szalinski",
       "date": "2026-12-30T10:00:00+00:00",
-      "traction_score": 10.77,
+      "traction_score": 9.77,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -3135,7 +3207,7 @@
       "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
       "author": "Casey Crownhart, James Temple",
       "date": "2026-12-30T10:00:00+00:00",
-      "traction_score": 10.77,
+      "traction_score": 9.77,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -3150,7 +3222,7 @@
       "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
       "author": "MIT Technology Review",
       "date": "2026-12-30T10:00:00+00:00",
-      "traction_score": 10.77,
+      "traction_score": 9.77,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -3165,7 +3237,7 @@
       "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "author": "John Timmer",
       "date": "2026-12-29T20:41:40+00:00",
-      "traction_score": 9.42,
+      "traction_score": 8.95,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3180,7 +3252,7 @@
       "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
       "author": "Jennifer Ouellette",
       "date": "2026-12-29T18:10:01+00:00",
-      "traction_score": 9.26,
+      "traction_score": 8.86,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3195,7 +3267,7 @@
       "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
       "author": "Beth Mole",
       "date": "2026-12-29T13:00:18+00:00",
-      "traction_score": 9.0,
+      "traction_score": 8.7,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3210,7 +3282,7 @@
       "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
       "author": "Jennifer Ouellette",
       "date": "2026-12-29T12:00:15+00:00",
-      "traction_score": 8.96,
+      "traction_score": 8.68,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3225,7 +3297,7 @@
       "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "author": "Michael Marshall",
       "date": "2026-12-29T10:00:00+00:00",
-      "traction_score": 8.88,
+      "traction_score": 8.63,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -3240,7 +3312,7 @@
       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
       "author": "Matthew King",
       "date": "2026-12-29T10:00:00+00:00",
-      "traction_score": 8.88,
+      "traction_score": 8.63,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -3255,7 +3327,7 @@
       "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "author": "John Timmer",
       "date": "2026-12-28T21:06:04+00:00",
-      "traction_score": 8.55,
+      "traction_score": 8.43,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3270,7 +3342,7 @@
       "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "author": "Jennifer Ouellette",
       "date": "2026-12-28T19:35:02+00:00",
-      "traction_score": 8.52,
+      "traction_score": 8.42,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3285,7 +3357,7 @@
       "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
       "author": "Jennifer Ouellette",
       "date": "2026-12-28T17:05:07+00:00",
-      "traction_score": 8.49,
+      "traction_score": 8.39,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3300,7 +3372,7 @@
       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "author": "John Timmer",
       "date": "2026-12-28T15:13:05+00:00",
-      "traction_score": 8.46,
+      "traction_score": 8.38,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3315,7 +3387,7 @@
       "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
       "author": "Federica Sgorbissa",
       "date": "2026-12-28T14:00:34+00:00",
-      "traction_score": 8.45,
+      "traction_score": 8.37,
       "meta": {
         "feed_title": "Ars Technica",
         "feed_url": "https://arstechnica.com/feed/"
@@ -3330,7 +3402,7 @@
       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "author": "Niba",
       "date": "2026-12-28T10:00:00+00:00",
-      "traction_score": 8.41,
+      "traction_score": 8.34,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -3345,7 +3417,7 @@
       "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
       "author": "Jenna Ahart",
       "date": "2026-12-28T10:00:00+00:00",
-      "traction_score": 8.41,
+      "traction_score": 8.34,
       "meta": {
         "feed_title": "MIT Technology Review",
         "feed_url": "https://www.technologyreview.com/feed/"
@@ -3435,51 +3507,6 @@
       "url": "https://techncruncher.blogspot.com/2022/11/top-10-ai-content-generator-writer.html",
       "author": "noreply@blogger.com (Unknown)",
       "date": "2022-11-15T08:58:00+00:00",
-      "traction_score": 8.25,
-      "meta": {
-        "feed_title": "Crunch Hype",
-        "feed_url": "https://feeds.feedburner.com/TechCrunch/"
-      }
-    },
-    {
-      "id": "85f7f56fc118",
-      "source": "news",
-      "type": "article",
-      "title": "Beginner Guide to CJ Affiliate (Commission Junction) in 2022",
-      "summary": "Image by vectorjuice on Freepik In this CJ Affiliate guide, I will share with you everything you need to get started on the platform, I will give you an in-depth look at the network and how it works. You will learn how to earn money with the platform. If you're not interested, I'll share some of the",
-      "url": "https://techncruncher.blogspot.com/2022/09/cj-affiliate-ultimate-guide-to.html",
-      "author": "noreply@blogger.com (Unknown)",
-      "date": "2022-09-10T08:57:00+00:00",
-      "traction_score": 8.25,
-      "meta": {
-        "feed_title": "Crunch Hype",
-        "feed_url": "https://feeds.feedburner.com/TechCrunch/"
-      }
-    },
-    {
-      "id": "f96b68f5db9a",
-      "source": "news",
-      "type": "article",
-      "title": "TOP 11 AI MARKETING TOOLS YOU SHOULD USE (Updated 2022)",
-      "summary": "The marketing industry is turning to artificial intelligence (AI) as a way to save time and execute smarter, more personalized campaigns. 61% of marketers say AI software is the most important aspect of their data strategy. If you’re late to the AI party, don’t worry. It’s easier than you think to s",
-      "url": "https://techncruncher.blogspot.com/2022/07/top-10-ai-marketing-tools-you-should-use.html",
-      "author": "noreply@blogger.com (Unknown)",
-      "date": "2022-07-13T15:25:00+00:00",
-      "traction_score": 8.25,
-      "meta": {
-        "feed_title": "Crunch Hype",
-        "feed_url": "https://feeds.feedburner.com/TechCrunch/"
-      }
-    },
-    {
-      "id": "8a7a990ab4de",
-      "source": "news",
-      "type": "article",
-      "title": "Most Frequently Asked Questions About Affiliate Marketing",
-      "summary": "There are lots of questions floating around about how affiliate marketing works, what to do and what not to do when it comes to setting up a business. With so much uncertainty surrounding both personal and business aspects of affiliate marketing. In this post, we will answer the most frequently aske",
-      "url": "https://techncruncher.blogspot.com/2022/06/most-frequently-asked-questions-about.html",
-      "author": "noreply@blogger.com (Unknown)",
-      "date": "2022-06-01T13:03:00+00:00",
       "traction_score": 8.25,
       "meta": {
         "feed_title": "Crunch Hype",
